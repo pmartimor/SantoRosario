@@ -43,7 +43,7 @@
       "screenshot": [
         "https://rezoelsantorosario.app/01.webp",
         "https://rezoelsantorosario.app/02.webp",
-        "https://rezoelsantorosario.app/04.webp"
+        "https://rezoelsantorosario.app/03.webp"
       ],
       "description": "App gratuita para rezar el Santo Rosario sin conexión a internet, con audio y texto sincronizados, sin anuncios y sin registro.",
       "installUrl": "https://play.google.com/store/apps/details?id=com.pmartimor.rosario",
@@ -214,6 +214,48 @@
 
         .btn-uptodown {
             background-color: var(--uptodown-color);
+        }
+
+        /* W1: botón «¿Tienes iPhone?» en gris (no es una descarga) y su aviso desplegable */
+        .btn-iphone {
+            background-color: #6b7280;
+            border: none;
+            width: 100%;
+            font-family: inherit;
+            cursor: pointer;
+        }
+
+        .aviso-iphone {
+            background-color: #f3f4f6;
+            border: 1px solid #d1d5db;
+            border-radius: 12px;
+            padding: 16px;
+            text-align: left;
+            font-size: 0.97rem;
+            color: var(--text-main);
+        }
+
+        .aviso-iphone[hidden] {
+            display: none;
+        }
+
+        .aviso-iphone p {
+            margin-bottom: 10px;
+        }
+
+        .aviso-iphone-botones {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 4px;
+        }
+
+        .btn-whatsapp {
+            background-color: #128c7e;
+        }
+
+        .btn-youtube {
+            background-color: #c4302b;
         }
 
         .btn-icon {
@@ -417,6 +459,25 @@
                         <span class="btn-sub">Para móviles sin Google Play</span>
                     </div>
                 </a>
+
+                <!-- W1: AVISO PARA QUIEN TIENE IPHONE. En Android y ordenador, botón gris cerrado;
+                     en iPhone o iPad, el aviso sale abierto arriba (ver el script del final). -->
+                <button type="button" class="btn btn-iphone" id="boton-iphone" aria-expanded="false" aria-controls="aviso-iphone">
+                    <svg class="btn-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><rect x="6" y="2.5" width="12" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M10.5 18.5h3"/></svg>
+                    <div class="btn-text">
+                        ¿Tienes iPhone?
+                        <span class="btn-sub">Versión en preparación</span>
+                    </div>
+                </button>
+
+                <div class="aviso-iphone" id="aviso-iphone" hidden>
+                    <p><strong>La versión para iPhone está en preparación.</strong></p>
+                    <p>Mientras tanto, puedes rezar con nosotros cada día en nuestro canal de WhatsApp o en YouTube.</p>
+                    <div class="aviso-iphone-botones">
+                        <a href="https://whatsapp.com/channel/0029VbDlwhP5q08bgFnjLP3h" class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer">Canal de WhatsApp</a>
+                        <a href="https://www.youtube.com/@rezoelsantorosario" class="btn btn-youtube" target="_blank" rel="noopener noreferrer">YouTube</a>
+                    </div>
+                </div>
             </div>
         </header>
 
@@ -453,8 +514,8 @@
             <p style="font-size: 0.92rem; color: var(--text-muted);">Interfaz clara, con letra legible y pensada para facilitar la oración diaria.</p>
             <div class="screenshots-grid">
                 <div class="screenshot-slot" style="padding: 0; border: none;"><img src="01.webp" alt="Pantalla de inicio: título Santo Rosario, botón para enviar el Rosario a un amigo, imagen de la Virgen y botones para elegir el día de la semana, de lunes a domingo" width="501" height="1140" loading="lazy" decoding="async"></div>
-                <div class="screenshot-slot" style="padding: 0; border: none;"><img src="02.webp" alt="Rezo de los Misterios Luminosos, el Bautismo de Jesús: imagen del misterio, contador de avemarías y texto del Avemaría en pantalla" width="501" height="1140" loading="lazy" decoding="async"></div>
-                <div class="screenshot-slot" style="padding: 0; border: none;"><img src="04.webp" alt="Configuración: tamaño de letra de las oraciones (pequeña, mediana o grande) con vista previa, velocidad del rezo (pausado, normal o rápido), enlace a la web y aviso de privacidad" width="501" height="1140" loading="lazy" decoding="async"></div>
+                <div class="screenshot-slot" style="padding: 0; border: none;"><img src="02.webp" alt="Rezo de los Misterios Gozosos, la Encarnación del Hijo de Dios: imagen del misterio entera, botones de inicio y pausa, contador de avemarías y texto del Avemaría en pantalla" width="501" height="1140" loading="lazy" decoding="async"></div>
+                <div class="screenshot-slot" style="padding: 0; border: none;"><img src="03.webp" alt="Configuración: tamaño de letra de las oraciones (pequeña, mediana o grande) con vista previa, velocidad del rezo (pausado, normal o rápido), enlace a la web y apartado Reza con nosotros con el canal de WhatsApp y YouTube" width="501" height="1140" loading="lazy" decoding="async"></div>
             </div>
         </section>
 
@@ -479,12 +540,39 @@
         <!-- PIE DE PÁGINA Y AVISO LEGAL / PRIVACIDAD WEB -->
         <footer>
             <p><strong>Agrupación Santo Rosario</strong> • Iniciativa sin ánimo de lucro</p>
-            <p>¿Tienes alguna duda o sugerencia? Escríbenos por mensaje directo en cualquiera de nuestras redes sociales <strong>Rezo el Santo Rosario</strong> (es la forma más rápida) </a>.</p>
+            <p>¿Tienes alguna duda o sugerencia? Escríbenos por mensaje directo en cualquiera de nuestras redes sociales <strong>Rezo el Santo Rosario</strong> (es la forma más rápida).</p>
 
             <div class="privacy-box">
                 <strong>Aviso Legal y Privacidad del Sitio Web:</strong> Esta página web es exclusivamente informativa y está promovida sin ánimo de lucro por voluntarios de la Agrupación Santo Rosario. Este sitio web <strong>no utiliza cookies</strong> propias ni de terceros con fines analíticos, publicitarios o de seguimiento, ni recopila por sí mismo datos personales de los visitantes. Más información en el <a href="aviso-legal.html">aviso legal y privacidad</a>. La política de privacidad específica de la aplicación Android puede consultarse en <a href="privacy-policy.html">este enlace</a> y en su ficha oficial de Google Play.
             </div>
         </footer>
     </div>
+
+    <!-- W1: el botón «¿Tienes iPhone?» abre y cierra el aviso. Si se entra desde un iPhone o
+         iPad, el aviso sale ya abierto y arriba, antes de los botones de Android. Sin cookies
+         ni nada que salga de la página. -->
+    <script>
+        (function () {
+            var boton = document.getElementById('boton-iphone');
+            var aviso = document.getElementById('aviso-iphone');
+            if (!boton || !aviso) return;
+
+            boton.addEventListener('click', function () {
+                var abrir = aviso.hidden;
+                aviso.hidden = !abrir;
+                boton.setAttribute('aria-expanded', abrir ? 'true' : 'false');
+            });
+
+            // iPadOS se presenta como un Mac, pero con pantalla táctil
+            var esIOS = /iPhone|iPad|iPod/.test(navigator.userAgent) ||
+                (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+            if (esIOS) {
+                var seccion = aviso.parentNode;
+                seccion.insertBefore(aviso, seccion.firstElementChild);
+                aviso.hidden = false;
+                boton.hidden = true;
+            }
+        })();
+    </script>
 </body>
 </html>
