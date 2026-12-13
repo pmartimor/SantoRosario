@@ -6,7 +6,7 @@
     <title>Santo Rosario sin Internet — App Gratuita para Android</title>
     <meta name="description" content="Descarga gratis la app Santo Rosario sin Internet. Sin anuncios, sin registro y sin consumo de datos. Una iniciativa de voluntarios de la Agrupación Santo Rosario.">
     <link rel="canonical" href="https://rezoelsantorosario.app/">
-    <meta name="theme-color" content="#1e3a5f">
+    <meta name="theme-color" content="#0f2440">
 
     <!-- Icono de la pestaña y del acceso directo en iPhone -->
     <link rel="icon" href="favicon.ico" sizes="any">
@@ -66,513 +66,311 @@
       }
     }
     </script>
+    <!--
+      Diseño 2.0 (13-12-2026): azul noche y dorado, como la App.
+      Todo funciona en el navegador del visitante: sin cookies, sin almacenamiento
+      (ni localStorage), sin enviar nada y sin cargar nada de fuera (ni fuentes de Google).
+    -->
     <style>
-        :root {
-            --bg-color: #faf8f5;
-            --card-bg: #ffffff;
-            --primary: #1e3a5f;
-            --primary-hover: #152a45;
-            --gold: #b8860b;
-            --gold-light: #f9f3e3;
-            --text-main: #222222;
-            --text-muted: #555555;
-            --border-color: #e6e0d6;
-            --huawei-color: #c7000b;
-            --uptodown-color: #00aad5;
-            --google-color: #0f9d58;
-        }
+:root{
+  --navy-900:#0b1b33; --navy-800:#0f2440; --navy:#1e3a5f; --navy-100:#e8eef6;
+  --gold:#c9a13b; --gold-soft:#e7cf8a;
+  --bg:#f3f5f9; --card:#fff; --text:#1b2330; --muted:#5b6575; --line:#e3e8ef;
+  --serif: "Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+  --sans: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0a1424; --card:#122039; --text:#e9edf4; --muted:#a8b3c4; --line:#22324d; --navy-100:#1a2c48; }
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
 
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
+/* ---------- CABECERA A TODO LO ANCHO, AZUL NOCHE COMO LA APP ---------- */
+.hero{
+  position:relative; overflow:hidden; color:#fff; text-align:center;
+  padding:40px 20px 34px;
+  background:
+    radial-gradient(120% 70% at 50% 0%, rgba(201,161,59,.28) 0%, rgba(201,161,59,0) 60%),
+    linear-gradient(180deg,var(--navy-800) 0%,var(--navy-900) 100%);
+}
+.hero::after{ /* estrellas muy suaves, sin imágenes */
+  content:""; position:absolute; inset:0; pointer-events:none; opacity:.35;
+  background-image:radial-gradient(1px 1px at 20% 30%,#fff,transparent),radial-gradient(1px 1px at 80% 20%,#fff,transparent),
+  radial-gradient(1px 1px at 65% 55%,#fff,transparent),radial-gradient(1px 1px at 12% 70%,#fff,transparent),radial-gradient(1px 1px at 90% 75%,#fff,transparent);
+}
+.hero > *{position:relative;z-index:1}
+.eyebrow{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-soft);font-weight:600;margin-bottom:18px}
+.medallon{display:block;width:116px;height:116px;margin:0 auto 18px;border-radius:50%;
+  box-shadow:0 0 0 3px var(--gold),0 0 0 9px rgba(201,161,59,.18),0 14px 34px rgba(0,0,0,.45);transition:transform .2s}
+.medallon:hover{transform:scale(1.04)}
+.medallon img{width:116px;height:116px;border-radius:50%;object-fit:cover}
+h1{font-family:var(--serif);font-weight:600;font-size:2rem;line-height:1.15;letter-spacing:.01em}
+h1 span{display:block;font-size:1.05rem;font-family:var(--sans);font-weight:400;color:var(--gold-soft);letter-spacing:.2em;text-transform:uppercase;margin-top:6px}
+.lema{color:#cfd8e6;max-width:330px;margin:14px auto 24px;font-size:1.02rem}
+.botones{max-width:360px;margin:0 auto;display:grid;gap:12px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:600;border-radius:14px;padding:15px 18px;font-size:1.02rem;border:0;font-family:inherit;cursor:pointer;transition:transform .12s,filter .12s}
+.btn:active{transform:scale(.98)}
+.btn-principal{background:linear-gradient(180deg,#e2be5c,var(--gold));color:var(--navy-900);box-shadow:0 8px 22px rgba(201,161,59,.35)}
+.btn-principal small{display:block;font-weight:500;font-size:.78rem;opacity:.85}
+.btn-texto{text-align:left;line-height:1.2}
+.otros-titulo{font-size:.82rem;color:#aab6c8;margin-top:6px}
+.otros{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.btn-borde{background:rgba(255,255,255,.06);color:#fff;border:1px solid rgba(255,255,255,.28);padding:12px 10px;font-size:.92rem;flex-direction:column;gap:0;line-height:1.25}
+.btn-borde br{display:none}
+.btn-iphone{background:none;color:#cfd8e6;font-weight:500;font-size:.9rem;padding:8px;text-decoration:underline;text-underline-offset:3px}
+.aviso-iphone{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:16px;text-align:left;font-size:.95rem;color:#e9edf4}
+.aviso-iphone p{margin-bottom:10px}
+.aviso-iphone .otros{margin-top:4px}
+[hidden]{display:none!important}
 
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-main);
-            line-height: 1.6;
-            -webkit-font-smoothing: antialiased;
-        }
+/* sellos de confianza bajo la cabecera */
+.sellos{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:22px}
+.sello{font-size:.8rem;color:#e9edf4;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:5px 11px}
 
-        .container {
-            max-width: 680px;
-            margin: 0 auto;
-            padding: 24px 18px 48px;
-        }
+/* ---------- CUERPO ---------- */
+main{max-width:680px;margin:0 auto;padding:22px 16px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 20px;margin-bottom:18px;box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px rgba(16,24,40,.05)}
+h2{font-family:var(--serif);font-weight:600;font-size:1.45rem;color:var(--navy);line-height:1.2;margin-bottom:6px}
+@media (prefers-color-scheme: dark){ h2{color:#f1d98f} }
+.intro{color:var(--muted);font-size:.95rem;margin-bottom:16px}
 
-        header {
-            text-align: center;
-            padding: 28px 16px 24px;
-            background: var(--card-bg);
-            border-radius: 18px;
-            border: 1px solid var(--border-color);
-            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
-            margin-bottom: 24px;
-        }
+/* Misterios de hoy */
+.hoy{padding:0;overflow:hidden}
+.hoy-img{aspect-ratio:3/1.25;object-fit:cover;width:100%}
+.hoy-cuerpo{padding:18px 20px 20px}
+.hoy-dia{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.hoy ol{margin:10px 0 16px 1.3em;color:var(--text);font-size:.95rem}
+.hoy li{margin:3px 0}
+.hoy li::marker{color:var(--gold);font-weight:700}
+.btn-azul{background:var(--navy);color:#fff}
+.btn-claro{background:var(--navy-100);color:var(--navy)}
+@media (prefers-color-scheme: dark){ .btn-claro{color:#e9edf4} }
+.fila{display:grid;gap:10px}
 
-        .badge {
-            display: inline-block;
-            background-color: var(--gold-light);
-            color: var(--gold);
-            font-weight: 700;
-            font-size: 0.82rem;
-            padding: 5px 12px;
-            border-radius: 20px;
-            border: 1px solid rgba(184, 134, 11, 0.25);
-            margin-bottom: 14px;
-            letter-spacing: 0.3px;
-        }
+/* Ventajas con iconos */
+.ventajas{list-style:none;display:grid;gap:14px}
+.ventajas li{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start}
+.ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--navy-100);color:var(--navy)}
+@media (prefers-color-scheme: dark){ .ico{color:var(--gold-soft)} }
+.ico svg{width:22px;height:22px}
+.ventajas strong{display:block;font-size:1rem}
+.ventajas span{color:var(--muted);font-size:.93rem}
 
-        .app-icon-placeholder {
-            width: 84px;
-            height: 84px;
-            margin: 0 auto 14px;
-            background: linear-gradient(135deg, var(--primary), #2c5282);
-            border-radius: 20px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #f6e05e;
-            font-size: 2.4rem;
-            box-shadow: 0 6px 14px rgba(30, 58, 95, 0.2);
-        }
+/* Capturas en carrusel: se desliza con el dedo, sin JavaScript */
+.carrusel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 14px;margin:0 -20px;scrollbar-width:none}
+.carrusel::-webkit-scrollbar{display:none}
+.movil{flex:0 0 62%;scroll-snap-align:center;border-radius:26px;padding:7px;background:#0b1220;box-shadow:0 10px 28px rgba(0,0,0,.25)}
+.movil img{border-radius:20px;width:100%;height:auto}
+.movil figcaption{color:#cfd8e6;font-size:.78rem;text-align:center;padding:8px 4px 4px}
+.desliza{font-size:.8rem;color:var(--muted);text-align:center}
 
-        /* Enlace del medallón a Google Play: mismo hueco que el icono, centrado */
-        .app-icon-enlace {
-            display: block;
-            width: 84px;
-            margin: 0 auto 14px;
-            border-radius: 20px;
-            transition: transform 0.15s ease;
-        }
-        .app-icon-enlace .app-icon-placeholder {
-            margin: 0;
-        }
-        .app-icon-enlace:hover,
-        .app-icon-enlace:focus-visible {
-            transform: scale(1.05);
-        }
-        .app-icon-enlace:focus-visible {
-            outline: 3px solid #f6e05e;
-            outline-offset: 3px;
-        }
+/* Manifiesto */
+.manifiesto{position:relative;background:linear-gradient(160deg,var(--navy) 0%,var(--navy-900) 100%);color:#e9edf4;border:0}
+.manifiesto h2{color:#f1d98f;font-style:italic}
+.manifiesto p{margin:10px 0;font-size:.97rem}
+.manifiesto strong{color:#fff}
+.comillas{position:absolute;right:16px;top:-6px;font-family:var(--serif);font-size:6rem;line-height:1;color:rgba(201,161,59,.25)}
 
-        h1 {
-            font-size: 1.75rem;
-            color: var(--primary);
-            line-height: 1.25;
-            margin-bottom: 10px;
-        }
+/* Redes en rejilla */
+.redes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.red{display:flex;align-items:center;gap:10px;text-decoration:none;border:1px solid var(--line);border-radius:14px;padding:10px 12px;background:var(--card)}
+.red i{width:30px;height:30px;border-radius:50%;flex:0 0 30px;display:grid;place-items:center;color:#fff;font-style:normal;font-weight:700;font-size:.8rem}
+.red b{display:block;font-size:.9rem}
+.red small{display:block;color:var(--muted);font-size:.72rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.red div{min-width:0}
 
-        .subtitle {
-            font-size: 1.05rem;
-            color: var(--text-muted);
-            max-width: 500px;
-            margin: 0 auto 22px;
-        }
+/* Compartir */
+.compartir{text-align:center}
+.compartir p{color:var(--muted);font-size:.93rem;margin-bottom:14px}
+.ok{font-size:.85rem;color:var(--gold);margin-top:8px;min-height:1.2em}
 
-        .download-section {
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-            max-width: 380px;
-            margin: 0 auto;
-        }
+/* Pie */
+footer{max-width:680px;margin:0 auto;padding:0 16px 40px;text-align:center;font-size:.83rem;color:var(--muted)}
+footer p{margin-bottom:8px}
+footer a{color:var(--navy);font-weight:600}
+@media (prefers-color-scheme: dark){ footer a{color:var(--gold-soft)} }
+.sin-cookies{display:inline-flex;gap:6px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;margin:6px 0 12px;font-weight:600;color:var(--text)}
+.privacidad{text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:.8rem;line-height:1.5}
 
-        .btn {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            text-decoration: none;
-            color: #ffffff;
-            font-weight: 600;
-            font-size: 1rem;
-            padding: 14px 20px;
-            border-radius: 12px;
-            transition: transform 0.15s ease, opacity 0.15s ease;
-            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
-        }
-
-        .btn:active {
-            transform: scale(0.98);
-        }
-
-        .btn:hover {
-            opacity: 0.93;
-        }
-
-        .btn-google {
-            background-color: var(--google-color);
-        }
-
-        .btn-huawei {
-            background-color: var(--huawei-color);
-        }
-
-        .btn-uptodown {
-            background-color: var(--uptodown-color);
-        }
-
-        /* W1: botón «¿Tienes iPhone?» en gris (no es una descarga) y su aviso desplegable */
-        .btn-iphone {
-            background-color: #6b7280;
-            border: none;
-            width: 100%;
-            font-family: inherit;
-            cursor: pointer;
-        }
-
-        .aviso-iphone {
-            background-color: #f3f4f6;
-            border: 1px solid #d1d5db;
-            border-radius: 12px;
-            padding: 16px;
-            text-align: left;
-            font-size: 0.97rem;
-            color: var(--text-main);
-        }
-
-        .aviso-iphone[hidden] {
-            display: none;
-        }
-
-        .aviso-iphone p {
-            margin-bottom: 10px;
-        }
-
-        .aviso-iphone-botones {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-            margin-top: 4px;
-        }
-
-        .btn-whatsapp {
-            background-color: #128c7e;
-        }
-
-        .btn-youtube {
-            background-color: #c4302b;
-        }
-
-        .btn-icon {
-            flex-shrink: 0;
-            display: block;
-        }
-
-        .btn-sub {
-            font-size: 0.78rem;
-            font-weight: 400;
-            opacity: 0.9;
-            display: block;
-        }
-
-        .btn-text {
-            text-align: left;
-            line-height: 1.25;
-        }
-
-        .card {
-            background: var(--card-bg);
-            border-radius: 16px;
-            border: 1px solid var(--border-color);
-            padding: 22px 20px;
-            margin-bottom: 20px;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
-        }
-
-        h2 {
-            font-size: 1.25rem;
-            color: var(--primary);
-            margin-bottom: 14px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .features-list {
-            list-style: none;
-            display: grid;
-            gap: 12px;
-        }
-
-        .features-list li {
-            display: flex;
-            align-items: flex-start;
-            gap: 10px;
-            font-size: 0.98rem;
-        }
-
-        .check {
-            color: var(--google-color);
-            font-weight: bold;
-            font-size: 1.1rem;
-            flex-shrink: 0;
-        }
-
-        .screenshots-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 10px;
-            margin-top: 12px;
-        }
-
-        .screenshot-slot {
-            aspect-ratio: 9 / 19;
-            background-color: #f1ede6;
-            border: 1px dashed #c8bfb0;
-            border-radius: 12px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            padding: 10px;
-            font-size: 0.8rem;
-            color: var(--text-muted);
-            overflow: hidden;
-        }
-
-        .screenshot-slot img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            border-radius: 10px;
-        }
-
-        .manifesto {
-            background-color: var(--gold-light);
-            border-color: rgba(184, 134, 11, 0.3);
-        }
-
-        .manifesto p {
-            margin-bottom: 10px;
-            font-size: 0.97rem;
-        }
-
-        .manifesto p:last-child {
-            margin-bottom: 0;
-        }
-
-        .social-links {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin-top: 14px;
-        }
-
-        .social-pill {
-            display: inline-block;
-            padding: 8px 14px;
-            background-color: #f3f0ea;
-            color: var(--primary);
-            text-decoration: none;
-            border-radius: 20px;
-            font-size: 0.88rem;
-            font-weight: 600;
-            border: 1px solid var(--border-color);
-        }
-
-        .social-pill:hover {
-            background-color: #e9e4da;
-        }
-
-        footer {
-            text-align: center;
-            margin-top: 32px;
-            padding-top: 20px;
-            border-top: 1px solid var(--border-color);
-            font-size: 0.83rem;
-            color: var(--text-muted);
-        }
-
-        footer a {
-            color: var(--primary);
-            font-weight: 600;
-        }
-
-        footer p {
-            margin-bottom: 8px;
-        }
-
-        .privacy-box {
-            background-color: #f4f1ec;
-            padding: 12px 14px;
-            border-radius: 10px;
-            margin-top: 12px;
-            font-size: 0.8rem;
-            line-height: 1.5;
-            text-align: left;
-        }
-
-        @media (max-width: 480px) {
-            h1 {
-                font-size: 1.5rem;
-            }
-            .screenshots-grid {
-                gap: 8px;
-            }
-        }
-    </style>
+/* Aparición suave al bajar (solo si el móvil no pide "reducir movimiento") */
+@media (prefers-reduced-motion: no-preference){
+  .aparece{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+  .aparece.visto{opacity:1;transform:none}
+}
+</style>
 </head>
 <body>
-    <div class="container">
-        <!-- CABECERA Y BOTONES DE DESCARGA -->
-        <header>
-            <span class="badge">Agrupación Santo Rosario • 25 años en redes</span>
-            <!-- El medallón lleva a la app en Google Play -->
-            <a href="https://play.google.com/store/apps/details?id=com.pmartimor.rosario" class="app-icon-enlace" target="_blank" rel="noopener noreferrer" aria-label="Descargar Santo Rosario sin Internet en Google Play" title="Descargar en Google Play">
-                <img src="ico1.webp" alt="Icono de la app Santo Rosario sin Internet" class="app-icon-placeholder" width="84" height="84" style="object-fit: cover;">
-            </a>
 
-            <h1>Santo Rosario sin Internet</h1>
-            <p class="subtitle">Reza el Santo Rosario en cualquier lugar, sin conexión, sin anuncios y sin pedirte ningún dato.</p>
+<header class="hero">
+  <p class="eyebrow">Agrupación Santo Rosario · 25 años en redes</p>
+  <a class="medallon" href="https://play.google.com/store/apps/details?id=com.pmartimor.rosario" target="_blank" rel="noopener noreferrer" aria-label="Descargar en Google Play">
+    <img src="ico1.webp" alt="Icono de la app Santo Rosario sin Internet" width="116" height="116">
+  </a>
+  <h1>Santo Rosario <span>sin Internet</span></h1>
+  <p class="lema">Reza el Santo Rosario en cualquier lugar, sin conexión, sin anuncios y sin pedirte ningún dato.</p>
 
-            <div class="download-section">
-                <!-- BOTÓN GOOGLE PLAY (ACTIVO) -->
-                <a href="https://play.google.com/store/apps/details?id=com.pmartimor.rosario" class="btn btn-google" target="_blank" rel="noopener noreferrer">
-                    <svg class="btn-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7 4.5v15a1 1 0 0 0 1.52.85l12-7.5a1 1 0 0 0 0-1.7l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>
-                    <div class="btn-text">
-                        Descargar en Google Play
-                        <span class="btn-sub">Para móviles Android estándar</span>
-                    </div>
-                </a>
-
-                
-                <!-- BOTÓN HUAWEI APPGALLERY -->
-                <a href="https://appgallery.huawei.com/app/C119245943" class="btn btn-huawei" target="_blank" rel="noopener noreferrer">
-                    <svg class="btn-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 8h14l-1 12H6L5 8z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 10V7a3 3 0 0 1 6 0v3"/></svg>
-                    <div class="btn-text">
-                        Descargar en AppGallery
-                        <span class="btn-sub">Para dispositivos Huawei</span>
-                    </div>
-                </a>
-
-                <!-- BOTÓN UPTODOWN (ficha en español) -->
-                <a href="https://com-pmartimor-rosario.uptodown.com/android" class="btn btn-uptodown" target="_blank" rel="noopener noreferrer">
-                    <svg class="btn-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
-                    <div class="btn-text">
-                        Descargar en Uptodown
-                        <span class="btn-sub">Para móviles sin Google Play</span>
-                    </div>
-                </a>
-
-                <!-- W1: AVISO PARA QUIEN TIENE IPHONE. En Android y ordenador, botón gris cerrado;
-                     en iPhone o iPad, el aviso sale abierto arriba (ver el script del final). -->
-                <button type="button" class="btn btn-iphone" id="boton-iphone" aria-expanded="false" aria-controls="aviso-iphone">
-                    <svg class="btn-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><rect x="6" y="2.5" width="12" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M10.5 18.5h3"/></svg>
-                    <div class="btn-text">
-                        ¿Tienes iPhone?
-                        <span class="btn-sub">Versión en preparación</span>
-                    </div>
-                </button>
-
-                <div class="aviso-iphone" id="aviso-iphone" hidden>
-                    <p><strong>La versión para iPhone está en preparación.</strong></p>
-                    <p>Mientras tanto, puedes rezar con nosotros cada día en nuestro canal de WhatsApp o en YouTube.</p>
-                    <div class="aviso-iphone-botones">
-                        <a href="https://whatsapp.com/channel/0029VbDlwhP5q08bgFnjLP3h" class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer">Canal de WhatsApp</a>
-                        <a href="https://www.youtube.com/@rezoelsantorosario" class="btn btn-youtube" target="_blank" rel="noopener noreferrer">YouTube</a>
-                    </div>
-                </div>
-            </div>
-        </header>
-
-        <!-- CARACTERÍSTICAS PRINCIPALES -->
-        <section class="card">
-            <h2>¿Por qué esta aplicación?</h2>
-            <ul class="features-list">
-                <li>
-                    <span class="check">✓</span>
-                    <div><strong>100 % sin internet:</strong> Una vez instalada, no necesita cobertura ni consume tus datos móviles. Ideal para rezar en el campo, de viaje o en templos sin señal.</div>
-                </li>
-                <li>
-                    <span class="check">✓</span>
-                    <div><strong>Totalmente gratuita:</strong> Sin pagos ocultos, sin suscripciones ni versiones de pago.</div>
-                </li>
-                <li>
-                    <span class="check">✓</span>
-                    <div><strong>Sin anuncios ni interrupciones:</strong> Nada rompe el recogimiento mientras rezas.</div>
-                </li>
-                <li>
-                    <span class="check">✓</span>
-                    <div><strong>Privacidad absoluta:</strong> No pide registro, ni correo electrónico, ni permisos innecesarios en tu teléfono.</div>
-                </li>
-                <li>
-                    <span class="check">✓</span>
-                    <div><strong>Audio y texto sincronizados:</strong> Síguelo leyendo en pantalla o apaga la pantalla y continúa rezando escuchando la guía.</div>
-                </li>
-            </ul>
-        </section>
-
-        <!-- CAPTURAS DE PANTALLA -->
-        <section class="card">
-            <h2>Así es por dentro</h2>
-            <p style="font-size: 0.92rem; color: var(--text-muted);">Interfaz clara, con letra legible y pensada para facilitar la oración diaria.</p>
-            <div class="screenshots-grid">
-                <div class="screenshot-slot" style="padding: 0; border: none;"><img src="01.webp" alt="Pantalla de inicio: título Santo Rosario, botón para enviar el Rosario a un amigo, imagen de la Virgen y botones para elegir el día de la semana, de lunes a domingo" width="501" height="1140" loading="lazy" decoding="async"></div>
-                <div class="screenshot-slot" style="padding: 0; border: none;"><img src="02.webp" alt="Rezo de los Misterios Gozosos, la Encarnación del Hijo de Dios: imagen del misterio entera, botones de inicio y pausa, contador de avemarías y texto del Avemaría en pantalla" width="501" height="1140" loading="lazy" decoding="async"></div>
-                <div class="screenshot-slot" style="padding: 0; border: none;"><img src="03.webp" alt="Configuración: tamaño de letra de las oraciones (pequeña, mediana o grande) con vista previa, velocidad del rezo (pausado, normal o rápido), enlace a la web y apartado Reza con nosotros con el canal de WhatsApp y YouTube" width="501" height="1140" loading="lazy" decoding="async"></div>
-            </div>
-        </section>
-
-        <!-- MANIFIESTO: NO VENDEMOS NADA -->
-        <section class="card manifesto">
-            <h2>«No vendemos nada»</h2>
-            <p>Esta aplicación ha sido desarrollada de forma altruista por programadores voluntarios de la <strong>Agrupación Santo Rosario</strong>, una comunidad católica que lleva <strong>25 años compartiendo la devoción al Santo Rosario y a la Virgen María</strong> en internet y redes sociales.</p>
-            <p>Nuestro único propósito es ofrecer una herramienta sencilla, digna y accesible para quien quiera rezar el Rosario cada día o aprender a rezarlo, sin pedir nada a cambio.</p>
-
-            <div class="social-links">
-                <a href="https://www.youtube.com/@rezoelsantorosario" class="social-pill" target="_blank" rel="noopener noreferrer">YouTube: @rezoelsantorosario</a>
-                <a href="https://whatsapp.com/channel/0029VbDlwhP5q08bgFnjLP3h" class="social-pill" target="_blank" rel="noopener noreferrer">Canal de WhatsApp</a>
-                <a href="https://www.facebook.com/share/1DRDQajLeg/" class="social-pill" target="_blank" rel="noopener noreferrer">Facebook: Rezo el Santo Rosario</a>
-                <a href="https://www.instagram.com/rezoelsantorosario/" class="social-pill" target="_blank" rel="noopener noreferrer">Instagram: @rezoelsantorosario</a>
-                <a href="https://www.threads.com/@rezoelsantorosario" class="social-pill" target="_blank" rel="noopener noreferrer">Threads: @rezoelsantorosario</a>
-                <a href="https://www.tiktok.com/@rezoelsantorosario" class="social-pill" target="_blank" rel="noopener noreferrer">TikTok: @rezoelsantorosario</a>
-                <a href="https://x.com/elrosariorezo" class="social-pill" target="_blank" rel="noopener noreferrer">X: @elrosariorezo</a>
-                <a href="https://pin.it/3VQxt5tyB" class="social-pill" target="_blank" rel="noopener noreferrer">Pinterest</a>
-            </div>
-        </section>
-
-        <!-- PIE DE PÁGINA Y AVISO LEGAL / PRIVACIDAD WEB -->
-        <footer>
-            <p><strong>Agrupación Santo Rosario</strong> • Iniciativa sin ánimo de lucro</p>
-            <p>¿Tienes alguna duda o sugerencia? Escríbenos por mensaje directo en cualquiera de nuestras redes sociales <strong>Rezo el Santo Rosario</strong> (es la forma más rápida).</p>
-
-            <div class="privacy-box">
-                <strong>Aviso Legal y Privacidad del Sitio Web:</strong> Esta página web es exclusivamente informativa y está promovida sin ánimo de lucro por voluntarios de la Agrupación Santo Rosario. Este sitio web <strong>no utiliza cookies</strong> propias ni de terceros con fines analíticos, publicitarios o de seguimiento, ni recopila por sí mismo datos personales de los visitantes. Más información en el <a href="aviso-legal.html">aviso legal y privacidad</a>. La política de privacidad específica de la aplicación Android puede consultarse en <a href="privacy-policy.html">este enlace</a> y en su ficha oficial de Google Play.
-            </div>
-        </footer>
+  <div class="botones" id="botones">
+    <a id="btn-play" class="btn btn-principal" href="https://play.google.com/store/apps/details?id=com.pmartimor.rosario" target="_blank" rel="noopener noreferrer">
+      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15a1 1 0 0 0 1.52.85l12-7.5a1 1 0 0 0 0-1.7l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>
+      <span class="btn-texto">Descargar gratis en Google Play<small>Para móviles Android</small></span>
+    </a>
+    <p class="otros-titulo">¿Tu móvil no tiene Google Play?</p>
+    <div class="otros" id="otros">
+      <a id="btn-huawei" class="btn btn-borde" href="https://appgallery.huawei.com/app/C119245943" target="_blank" rel="noopener noreferrer">AppGallery<br><small style="font-weight:400;opacity:.8">Huawei</small></a>
+      <a class="btn btn-borde" href="https://com-pmartimor-rosario.uptodown.com/android" target="_blank" rel="noopener noreferrer">Uptodown<br><small style="font-weight:400;opacity:.8">Sin Google Play</small></a>
     </div>
+    <button type="button" class="btn btn-iphone" id="boton-iphone" aria-expanded="false" aria-controls="aviso-iphone">¿Tienes iPhone? Versión en preparación</button>
+    <div class="aviso-iphone" id="aviso-iphone" hidden>
+      <p><strong>La versión para iPhone está en preparación.</strong></p>
+      <p>Mientras tanto, puedes rezar con nosotros cada día en nuestro canal de WhatsApp o en YouTube.</p>
+      <div class="otros">
+        <a class="btn btn-borde" href="https://whatsapp.com/channel/0029VbDlwhP5q08bgFnjLP3h" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a class="btn btn-borde" href="https://www.youtube.com/@rezoelsantorosario" target="_blank" rel="noopener noreferrer">YouTube</a>
+      </div>
+    </div>
+  </div>
 
-    <!-- W1: el botón «¿Tienes iPhone?» abre y cierra el aviso. Si se entra desde un iPhone o
-         iPad, el aviso sale ya abierto y arriba, antes de los botones de Android. Sin cookies
-         ni nada que salga de la página. -->
-    <script>
-        (function () {
-            var boton = document.getElementById('boton-iphone');
-            var aviso = document.getElementById('aviso-iphone');
-            if (!boton || !aviso) return;
+  <div class="sellos" aria-label="Ventajas">
+    <span class="sello">✓ Gratis</span><span class="sello">✓ Sin anuncios</span><span class="sello">✓ Sin internet</span><span class="sello">✓ Sin registro</span>
+  </div>
+</header>
 
-            boton.addEventListener('click', function () {
-                var abrir = aviso.hidden;
-                aviso.hidden = !abrir;
-                boton.setAttribute('aria-expanded', abrir ? 'true' : 'false');
-            });
+<main>
+  <!-- NUEVO: MISTERIOS DE HOY (lo calcula el móvil del visitante; no guarda nada) -->
+  <section class="card hoy aparece" id="hoy" hidden>
+    <img class="hoy-img" id="hoy-img" alt="" width="1200" height="400">
+    <div class="hoy-cuerpo">
+      <p class="hoy-dia" id="hoy-dia">Hoy</p>
+      <h2 id="hoy-titulo">Misterios del día</h2>
+      <ol id="hoy-lista"></ol>
+      <div class="fila">
+        <a class="btn btn-azul" href="https://www.youtube.com/@rezoelsantorosario" target="_blank" rel="noopener noreferrer">▶ Rezar hoy con el vídeo</a>
+        <a class="btn btn-claro" href="https://play.google.com/store/apps/details?id=com.pmartimor.rosario" target="_blank" rel="noopener noreferrer">📿 Rezar con la App, sin internet</a>
+      </div>
+    </div>
+  </section>
 
-            // iPadOS se presenta como un Mac, pero con pantalla táctil
-            var esIOS = /iPhone|iPad|iPod/.test(navigator.userAgent) ||
-                (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-            if (esIOS) {
-                var seccion = aviso.parentNode;
-                seccion.insertBefore(aviso, seccion.firstElementChild);
-                aviso.hidden = false;
-                boton.hidden = true;
-            }
-        })();
-    </script>
+  <section class="card aparece">
+    <h2>¿Por qué esta aplicación?</h2>
+    <p class="intro">Pensada para rezar, no para distraer.</p>
+    <ul class="ventajas">
+      <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 8.8a15 15 0 0 1 4.2-2.6M10.7 5.1A15 15 0 0 1 22 8.8M5 12.5a10 10 0 0 1 3.4-2M14.5 10.3A10 10 0 0 1 19 12.5M8.5 16a5 5 0 0 1 7 0M12 20h.01M3 3l18 18"/></svg></span>
+        <div><strong>100 % sin internet</strong><span>Una vez instalada, no necesita cobertura ni consume tus datos móviles. Ideal para rezar en el campo, de viaje o en templos sin señal.</span></div></li>
+      <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 12h18M7.5 8a2.5 2.5 0 1 1 4.5-1.5A2.5 2.5 0 1 1 16.5 8"/></svg></span>
+        <div><strong>Totalmente gratuita</strong><span>Sin pagos ocultos, sin suscripciones ni versiones de pago.</span></div></li>
+      <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg></span>
+        <div><strong>Sin anuncios ni interrupciones</strong><span>Nada rompe el recogimiento mientras rezas.</span></div></li>
+      <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+        <div><strong>Privacidad absoluta</strong><span>No pide registro, ni correo electrónico, ni permisos innecesarios en tu teléfono.</span></div></li>
+      <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><rect x="3" y="14" width="4" height="7" rx="1.5"/><rect x="17" y="14" width="4" height="7" rx="1.5"/></svg></span>
+        <div><strong>Audio y texto sincronizados</strong><span>Síguelo leyendo en pantalla o apaga la pantalla y continúa rezando escuchando la guía.</span></div></li>
+    </ul>
+  </section>
+
+  <section class="card aparece">
+    <h2>Así es por dentro</h2>
+    <p class="intro">Interfaz clara, con letra legible y pensada para facilitar la oración diaria.</p>
+    <div class="carrusel">
+      <figure class="movil"><img src="01.webp" width="501" height="1140" loading="lazy" alt="Pantalla de inicio con la Virgen y los días de la semana"><figcaption>Elige el día</figcaption></figure>
+      <figure class="movil"><img src="02.webp" width="501" height="1140" loading="lazy" alt="Rezo de un misterio con contador de avemarías"><figcaption>Reza con audio y texto</figcaption></figure>
+      <figure class="movil"><img src="03.webp" width="501" height="1140" loading="lazy" alt="Configuración: tamaño de letra y velocidad"><figcaption>A tu medida</figcaption></figure>
+    </div>
+    <p class="desliza">Desliza para ver más →</p>
+  </section>
+
+  <section class="card manifiesto aparece">
+    <span class="comillas" aria-hidden="true">«</span>
+    <h2>«No vendemos nada»</h2>
+    <p>Esta aplicación ha sido desarrollada de forma altruista por programadores voluntarios de la <strong>Agrupación Santo Rosario</strong>, una comunidad católica que lleva <strong>25 años compartiendo la devoción al Santo Rosario y a la Virgen María</strong> en internet y redes sociales.</p>
+    <p>Nuestro único propósito es ofrecer una herramienta sencilla, digna y accesible para quien quiera rezar el Rosario cada día o aprender a rezarlo, sin pedir nada a cambio.</p>
+  </section>
+
+  <section class="card aparece">
+    <h2>Reza con nosotros</h2>
+    <p class="intro">Cada día, en tu red favorita.</p>
+    <div class="redes">
+      <a class="red" href="https://www.youtube.com/@rezoelsantorosario" target="_blank" rel="noopener noreferrer"><i style="background:#e62117">▶</i><div><b>YouTube</b><small>@rezoelsantorosario</small></div></a>
+      <a class="red" href="https://whatsapp.com/channel/0029VbDlwhP5q08bgFnjLP3h" target="_blank" rel="noopener noreferrer"><i style="background:#25a35a">W</i><div><b>WhatsApp</b><small>Canal</small></div></a>
+      <a class="red" href="https://www.facebook.com/share/1DRDQajLeg/" target="_blank" rel="noopener noreferrer"><i style="background:#1877f2">f</i><div><b>Facebook</b><small>Rezo el Santo Rosario</small></div></a>
+      <a class="red" href="https://www.instagram.com/rezoelsantorosario/" target="_blank" rel="noopener noreferrer"><i style="background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af)">◎</i><div><b>Instagram</b><small>@rezoelsantorosario</small></div></a>
+      <a class="red" href="https://www.tiktok.com/@rezoelsantorosario" target="_blank" rel="noopener noreferrer"><i style="background:#111">♪</i><div><b>TikTok</b><small>@rezoelsantorosario</small></div></a>
+      <a class="red" href="https://www.threads.com/@rezoelsantorosario" target="_blank" rel="noopener noreferrer"><i style="background:#111">@</i><div><b>Threads</b><small>@rezoelsantorosario</small></div></a>
+      <a class="red" href="https://x.com/elrosariorezo" target="_blank" rel="noopener noreferrer"><i style="background:#111">X</i><div><b>X</b><small>@elrosariorezo</small></div></a>
+      <a class="red" href="https://pin.it/3VQxt5tyB" target="_blank" rel="noopener noreferrer"><i style="background:#e60023">P</i><div><b>Pinterest</b><small>Rezo el Santo Rosario</small></div></a>
+    </div>
+  </section>
+
+  <!-- NUEVO: COMPARTIR (abre el menú de compartir del propio móvil) -->
+  <section class="card compartir aparece">
+    <h2>¿Conoces a alguien que reza el Rosario?</h2>
+    <p>Regálale la App: es gratis y no pide nada.</p>
+    <button class="btn btn-principal" id="compartir" type="button" style="width:100%">📤 Compartir esta página</button>
+    <p class="ok" id="compartir-ok"></p>
+  </section>
+</main>
+
+<footer>
+  <p class="sin-cookies">🔒 Esta web no usa cookies ni te rastrea</p>
+  <p><strong>Agrupación Santo Rosario</strong> · Iniciativa sin ánimo de lucro</p>
+  <p>¿Tienes alguna duda o sugerencia? Escríbenos por mensaje directo en cualquiera de nuestras redes sociales <strong>Rezo el Santo Rosario</strong> (es la forma más rápida).</p>
+  <div class="privacidad">
+    <strong>Aviso Legal y Privacidad del Sitio Web:</strong> Esta página web es exclusivamente informativa y está promovida sin ánimo de lucro por voluntarios de la Agrupación Santo Rosario. Este sitio web <strong>no utiliza cookies</strong> propias ni de terceros con fines analíticos, publicitarios o de seguimiento, ni recopila por sí mismo datos personales de los visitantes. Más información en el <a href="aviso-legal.html">aviso legal y privacidad</a>. La política de privacidad específica de la aplicación Android puede consultarse en <a href="privacy-policy.html">este enlace</a> y en su ficha oficial de Google Play.
+  </div>
+</footer>
+
+<script>
+/* Todo ocurre en el móvil del visitante: no hay cookies, no se guarda nada y no se envía nada. */
+(function(){
+  // 1) Misterios de hoy, según el día de la semana del propio móvil
+  var M = {
+    gozosos:{n:"Misterios Gozosos",img:["i_ls1","i_ls2"],l:["La Encarnación del Hijo de Dios","La Visitación de Nuestra Señora a su prima santa Isabel","El Nacimiento del Hijo de Dios en Belén","La Presentación de Jesús en el Templo","El Niño Jesús perdido y hallado en el Templo"]},
+    dolorosos:{n:"Misterios Dolorosos",img:["i_mv1","i_mv2"],l:["La Oración de Jesús en el Huerto","La Flagelación del Señor","La Coronación de espinas","Jesús con la Cruz a cuestas camino del Calvario","La Crucifixión y Muerte de Nuestro Señor"]},
+    gloriosos:{n:"Misterios Gloriosos",img:["i_xd1","i_xd2"],l:["La Resurrección del Hijo de Dios","La Ascensión del Señor a los Cielos","La Venida del Espíritu Santo","La Asunción de Nuestra Señora a los Cielos","La Coronación de la Santísima Virgen"]},
+    luminosos:{n:"Misterios Luminosos",img:["i_ju1","i_ju1"],l:["El Bautismo de Jesús en el Jordán","Las bodas de Caná","El anuncio del Reino de Dios","La Transfiguración del Señor","La institución de la Eucaristía"]}
+  };
+  //      dom          lun         mar          mié          jue          vie          sáb
+  var D = [["domingo","gloriosos",1],["lunes","gozosos",0],["martes","dolorosos",0],["miércoles","gloriosos",0],["jueves","luminosos",0],["viernes","dolorosos",1],["sábado","gozosos",1]];
+  var d = D[new Date().getDay()], m = M[d[1]];
+  document.getElementById("hoy-dia").textContent = "Hoy, " + d[0];
+  document.getElementById("hoy-titulo").textContent = "Se rezan los " + m.n;
+  document.getElementById("hoy-img").src = "misterios/" + m.img[d[2]] + ".webp";
+  document.getElementById("hoy").hidden = false;
+  document.getElementById("hoy-img").alt = m.n;
+  var ol = document.getElementById("hoy-lista");
+  m.l.forEach(function(t){ var li=document.createElement("li"); li.textContent=t; ol.appendChild(li); });
+
+  // 2) iPhone: igual que ahora (aviso abierto si entra desde iPhone o iPad)
+  var boton=document.getElementById("boton-iphone"), aviso=document.getElementById("aviso-iphone");
+  boton.addEventListener("click",function(){ var a=aviso.hidden; aviso.hidden=!a; boton.setAttribute("aria-expanded",a?"true":"false"); });
+  var esIOS=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+  if(esIOS){ var b=document.getElementById("botones"); b.insertBefore(aviso,b.firstElementChild); aviso.hidden=false; boton.hidden=true; }
+
+  // 3) NUEVO: móvil Huawei -> AppGallery pasa a ser el botón grande
+  if(/HUAWEI|HONOR|HarmonyOS|HMSCore/i.test(navigator.userAgent)){
+    var play=document.getElementById("btn-play"), hw=document.getElementById("btn-huawei");
+    hw.className="btn btn-principal"; hw.innerHTML='<span class="btn-texto">Descargar gratis en AppGallery<small>Para tu móvil Huawei</small></span>';
+    play.className="btn btn-borde"; play.innerHTML="Google Play";
+    document.getElementById("botones").insertBefore(hw,document.getElementById("botones").firstElementChild);
+    document.getElementById("otros").appendChild(play);
+    document.querySelector(".otros-titulo").textContent = "También en:";
+  }
+
+  // 4) NUEVO: compartir con el menú del propio móvil (WhatsApp, Telegram...)
+  var url="https://rezoelsantorosario.app/";
+  document.getElementById("compartir").addEventListener("click",function(){
+    var datos={title:"Santo Rosario sin Internet",text:"Te regalo esta App para rezar el Santo Rosario: gratis, sin anuncios y sin internet 📿",url:url};
+    if(navigator.share){ navigator.share(datos).catch(function(){}); }
+    else if(navigator.clipboard){ navigator.clipboard.writeText(url).then(function(){ document.getElementById("compartir-ok").textContent="Enlace copiado. Pégalo donde quieras."; }); }
+  });
+
+  // 5) Aparición suave de cada bloque al bajar
+  if("IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("visto"); io.unobserve(e.target);} }); },{threshold:.12});
+    document.querySelectorAll(".aparece").forEach(function(el){ io.observe(el); });
+  } else { document.querySelectorAll(".aparece").forEach(function(el){ el.classList.add("visto"); }); }
+})();
+</script>
 </body>
 </html>
