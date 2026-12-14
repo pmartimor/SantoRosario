@@ -1,0 +1,96 @@
+---
+# Letanías de la Virgen (lauretanas). Texto: _data/letanias.yml, GENERADO desde la App
+# con Redes\Web\jekyll-local\letanias_web.py (no editar a mano).
+# Aprobada por el equipo el 14-12-2026.
+layout: pagina
+campana: letanias
+title: "Letanías de la Virgen (lauretanas) completas"
+description: "Texto completo de las Letanías Lauretanas, con las invocaciones añadidas en 2020, para rezarlas al final del Rosario. Con vídeo y App gratis."
+h1: "Letanías de la Virgen"
+h1_sub: "Lauretanas"
+og:
+  imagen: /letanias/letanias.webp
+  imagen_alt: "La Virgen María rodeada de ángeles que cantan y tocan instrumentos"
+imagen: /letanias/letanias.webp
+videos: [lunes]
+jsonld: jsonld/pagina.html
+migas:
+  - nombre: Cómo rezar el Rosario
+    url: /como-rezar-el-rosario/
+---
+{%- assign l = site.data.letanias -%}
+  <section class="card intro-misterios">
+    <img class="foto"src="{{ '/letanias/letanias.webp' | relative_url }}" width="640" height="499" alt="La Virgen María rodeada de ángeles que cantan y tocan instrumentos">
+    <p>Las letanías son una oración de alabanza a la Virgen con muchos de sus títulos. Se rezan al <a href="{{ '/como-rezar-el-rosario/' | relative_url }}">final del Rosario</a>. Se llaman <strong>lauretanas</strong> porque se cantaban en el santuario de Loreto, en Italia.</p>
+    <p><strong>Cómo se rezan:</strong> quien guía dice cada invocación y todos responden. La respuesta está en <span class="resp-muestra">dorado</span>.</p>
+  </section>
+
+  <section class="card letanias">
+    <h2>Texto completo</h2>
+    <p class="par"><span class="v">{{ l.apertura.v }}</span> <span class="r">{{ l.apertura.r }}</span></p>
+
+    <ul class="pares">
+{%- for x in l.inicio %}
+      <li><span class="v">{{ x.v }}.</span> <span class="r">{{ x.r }}.</span></li>
+{%- endfor %}
+    </ul>
+
+    <div class="grupo">
+      <p class="responde">A cada una se responde: <b>{{ l.trinidad.respuesta }}.</b></p>
+      <ul class="lista">
+{%- for x in l.trinidad.lista %}
+        <li>{{ x }}</li>
+{%- endfor %}
+      </ul>
+    </div>
+
+    <div class="grupo">
+      <p class="responde">A cada una se responde: <b>{{ l.maria.respuesta }}.</b></p>
+      <ul class="lista">
+{%- for x in l.maria.lista %}
+        <li{% if x.nueva %} class="nueva"{% endif %}>{{ x.v }}{% if x.nueva %} <span class="marca-2020" title="Añadida en 2020">✦</span>{% endif %}</li>
+{%- endfor %}
+      </ul>
+    </div>
+    <p class="nota">✦ Invocaciones añadidas por el papa Francisco en 2020.</p>
+
+    <ul class="pares">
+{%- for x in l.cordero %}
+      <li><span class="v">{{ x.v }}.</span> <span class="r">{{ x.r }}.</span></li>
+{%- endfor %}
+    </ul>
+
+    <p class="par"><span class="v">{{ l.cierre.v }}.</span> <span class="r">{{ l.cierre.r }}</span></p>
+  </section>
+
+  <section class="card">
+    <h2>Después de las letanías</h2>
+    <p class="intro">Se rezan un Padrenuestro, un Avemaría y un Gloria por las intenciones del Papa, la Salve y estas oraciones. Todas están en la guía <a href="{{ '/como-rezar-el-rosario/' | relative_url }}">Cómo rezar el Rosario</a>.</p>
+    {% include oracion.html o="salve" %}
+    {% include oracion.html o="bajo_tu_amparo" %}
+    {% include oracion.html o="concedenos" %}
+  </section>
+
+  <section class="card">
+    <h2>Rézalas con el vídeo</h2>
+    <p class="intro">El enlace abre el vídeo justo en las letanías.</p>
+    {% include video.html dia="lunes" desde="letanias" titulo="Letanías de la Virgen (vídeo del lunes)" %}
+    <p class="nota otros-dias">Las letanías en el vídeo de otro día:
+{%- assign semana = "martes,miércoles,jueves,viernes,sábado,domingo" | split: "," -%}
+{%- for d in semana %}{% assign v = site.data.videos.dias | where: "dia", d | first %}
+      <a href="https://www.youtube.com/watch?v={{ v.id }}&amp;t={{ v.letanias }}s" target="_blank" rel="noopener noreferrer">{{ d }}</a>{% unless forloop.last %} ·{% endunless %}
+{%- endfor %}
+    </p>
+  </section>
+
+  {% include boton-app.html campana=page.campana %}
+
+  <section class="card">
+    <h2>Sigue leyendo</h2>
+    <ul class="otros-misterios">
+      <li><a href="{{ '/como-rezar-el-rosario/' | relative_url }}"><b>Cómo rezar el Rosario</b><small>Paso a paso, con las oraciones</small></a></li>
+{%- for clave in site.data.misterios.orden %}{% assign o = site.data.misterios[clave] %}
+      <li><a href="{{ o.url | relative_url }}"><b>{{ o.nombre }}</b><small>{{ o.dias_texto }}</small></a></li>
+{%- endfor %}
+    </ul>
+  </section>

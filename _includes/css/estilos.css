@@ -1,0 +1,277 @@
+:root{
+  --navy-900:#0b1b33; --navy-800:#0f2440; --navy:#1e3a5f; --navy-100:#e8eef6;
+  --gold:#c9a13b; --gold-soft:#e7cf8a;
+  --bg:#f3f5f9; --card:#fff; --text:#1b2330; --muted:#5b6575; --line:#e3e8ef;
+  --serif: "Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+  --sans: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0a1424; --card:#122039; --text:#e9edf4; --muted:#a8b3c4; --line:#22324d; --navy-100:#1a2c48; }
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+
+/* ---------- CABECERA A TODO LO ANCHO, AZUL NOCHE COMO LA APP ---------- */
+.hero{
+  position:relative; overflow:hidden; color:#fff; text-align:center;
+  padding:40px 20px 34px;
+  background:
+    radial-gradient(120% 70% at 50% 0%, rgba(201,161,59,.28) 0%, rgba(201,161,59,0) 60%),
+    linear-gradient(180deg,var(--navy-800) 0%,var(--navy-900) 100%);
+}
+.hero::after{ /* estrellas muy suaves, sin imágenes */
+  content:""; position:absolute; inset:0; pointer-events:none; opacity:.35;
+  background-image:radial-gradient(1px 1px at 20% 30%,#fff,transparent),radial-gradient(1px 1px at 80% 20%,#fff,transparent),
+  radial-gradient(1px 1px at 65% 55%,#fff,transparent),radial-gradient(1px 1px at 12% 70%,#fff,transparent),radial-gradient(1px 1px at 90% 75%,#fff,transparent);
+}
+.hero > *{position:relative;z-index:1}
+.eyebrow{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-soft);font-weight:600;margin-bottom:18px}
+.medallon{display:block;width:116px;height:116px;margin:0 auto 18px;border-radius:50%;
+  box-shadow:0 0 0 3px var(--gold),0 0 0 9px rgba(201,161,59,.18),0 14px 34px rgba(0,0,0,.45);transition:transform .2s}
+.medallon:hover{transform:scale(1.04)}
+.medallon img{width:116px;height:116px;border-radius:50%;object-fit:cover}
+h1{font-family:var(--serif);font-weight:600;font-size:2rem;line-height:1.15;letter-spacing:.01em}
+h1 span{display:block;font-size:1.05rem;font-family:var(--sans);font-weight:400;color:var(--gold-soft);letter-spacing:.2em;text-transform:uppercase;margin-top:6px}
+.lema{color:#cfd8e6;max-width:330px;margin:14px auto 24px;font-size:1.02rem}
+.botones{max-width:360px;margin:0 auto;display:grid;gap:12px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:600;border-radius:14px;padding:15px 18px;font-size:1.02rem;border:0;font-family:inherit;cursor:pointer;transition:transform .12s,filter .12s}
+.btn:active{transform:scale(.98)}
+.btn-principal{background:linear-gradient(180deg,#e2be5c,var(--gold));color:var(--navy-900);box-shadow:0 8px 22px rgba(201,161,59,.35)}
+.btn-principal small{display:block;font-weight:500;font-size:.78rem;opacity:.85}
+.btn-texto{text-align:left;line-height:1.2}
+.otros-titulo{font-size:.82rem;color:#aab6c8;margin-top:6px}
+.otros{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.btn-borde{background:rgba(255,255,255,.06);color:#fff;border:1px solid rgba(255,255,255,.28);padding:12px 10px;font-size:.92rem;flex-direction:column;gap:0;line-height:1.25}
+.btn-borde br{display:none}
+.btn-iphone{background:none;color:#cfd8e6;font-weight:500;font-size:.9rem;padding:8px;text-decoration:underline;text-underline-offset:3px}
+.aviso-iphone{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:16px;text-align:left;font-size:.95rem;color:#e9edf4}
+.aviso-iphone p{margin-bottom:10px}
+.aviso-iphone .otros{margin-top:4px}
+[hidden]{display:none!important}
+
+/* sellos de confianza bajo la cabecera */
+.sellos{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:22px}
+.sello{font-size:.8rem;color:#e9edf4;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:5px 11px}
+
+/* ---------- CUERPO ---------- */
+main{max-width:680px;margin:0 auto;padding:22px 16px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 20px;margin-bottom:18px;box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px rgba(16,24,40,.05)}
+h2{font-family:var(--serif);font-weight:600;font-size:1.45rem;color:var(--navy);line-height:1.2;margin-bottom:6px}
+@media (prefers-color-scheme: dark){ h2{color:#f1d98f} }
+.intro{color:var(--muted);font-size:.95rem;margin-bottom:16px}
+
+/* Misterios de hoy */
+.hoy{padding:0;overflow:hidden}
+.hoy-img{aspect-ratio:3/1.25;object-fit:cover;width:100%}
+.hoy-cuerpo{padding:18px 20px 20px}
+.hoy-dia{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.hoy ol{margin:10px 0 16px 1.3em;color:var(--text);font-size:.95rem}
+.hoy li{margin:3px 0}
+.hoy li::marker{color:var(--gold);font-weight:700}
+.hoy-mas{margin:-6px 0 16px;font-size:.95rem}
+.hoy-mas a{color:var(--navy);font-weight:700}
+@media (prefers-color-scheme: dark){ .hoy-mas a{color:var(--gold-soft)} }
+.btn-azul{background:var(--navy);color:#fff}
+.btn-claro{background:var(--navy-100);color:var(--navy)}
+@media (prefers-color-scheme: dark){ .btn-claro{color:#e9edf4} }
+.fila{display:grid;gap:10px}
+
+/* Ventajas con iconos */
+.ventajas{list-style:none;display:grid;gap:14px}
+.ventajas li{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start}
+.ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--navy-100);color:var(--navy)}
+@media (prefers-color-scheme: dark){ .ico{color:var(--gold-soft)} }
+.ico svg{width:22px;height:22px}
+.ventajas strong{display:block;font-size:1rem}
+.ventajas span{color:var(--muted);font-size:.93rem}
+
+/* Capturas en carrusel: se desliza con el dedo, sin JavaScript */
+.carrusel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 14px;margin:0 -20px;scrollbar-width:none}
+.carrusel::-webkit-scrollbar{display:none}
+.movil{flex:0 0 62%;scroll-snap-align:center;border-radius:26px;padding:7px;background:#0b1220;box-shadow:0 10px 28px rgba(0,0,0,.25)}
+.movil img{border-radius:20px;width:100%;height:auto}
+.movil figcaption{color:#cfd8e6;font-size:.78rem;text-align:center;padding:8px 4px 4px}
+.desliza{font-size:.8rem;color:var(--muted);text-align:center}
+
+/* Manifiesto */
+.manifiesto{position:relative;background:linear-gradient(160deg,var(--navy) 0%,var(--navy-900) 100%);color:#e9edf4;border:0}
+.manifiesto h2{color:#f1d98f;font-style:italic}
+.manifiesto p{margin:10px 0;font-size:.97rem}
+.manifiesto strong{color:#fff}
+.comillas{position:absolute;right:16px;top:-6px;font-family:var(--serif);font-size:6rem;line-height:1;color:rgba(201,161,59,.25)}
+
+/* Redes en rejilla */
+.redes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.red{display:flex;align-items:center;gap:10px;text-decoration:none;border:1px solid var(--line);border-radius:14px;padding:10px 12px;background:var(--card)}
+.red i{width:30px;height:30px;border-radius:50%;flex:0 0 30px;display:grid;place-items:center;color:#fff;font-style:normal;font-weight:700;font-size:.8rem}
+.red b{display:block;font-size:.9rem}
+.red small{display:block;color:var(--muted);font-size:.72rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.red div{min-width:0}
+
+/* Compartir */
+.compartir{text-align:center}
+.compartir p{color:var(--muted);font-size:.93rem;margin-bottom:14px}
+.ok{font-size:.85rem;color:var(--gold);margin-top:8px;min-height:1.2em}
+
+/* Tarjeta de vídeo: enlace a YouTube con miniatura propia (sin reproductor dentro de la web) */
+.videos{display:grid;gap:14px}
+.video{display:block;text-decoration:none;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card);box-shadow:0 1px 2px rgba(16,24,40,.04),0 6px 18px rgba(16,24,40,.06);transition:transform .12s}
+.video:active{transform:scale(.99)}
+.video-img{position:relative;display:block}
+.video-img img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.video-play{position:absolute;left:10px;bottom:10px;width:56px;height:40px;border-radius:12px;background:rgba(11,27,51,.85);box-shadow:0 0 0 2px var(--gold),0 6px 16px rgba(0,0,0,.4);display:grid;place-items:center;transition:background .15s}
+.video-play svg{width:22px;height:22px;fill:#fff}
+.video:hover .video-play,.video:focus-visible .video-play{background:var(--gold)}
+.video-texto{display:block;padding:12px 14px 14px}
+.video-texto b{display:block;font-size:1rem;line-height:1.3}
+.video-texto small{display:block;color:var(--muted);font-size:.8rem;margin-top:3px}
+
+/* ---------- PÁGINAS DE CONTENIDO (misterios, cómo rezar, letanías…) ---------- */
+.hero-pagina{padding:16px 20px 26px}
+.marca{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:#e9edf4;font-size:.9rem;margin-bottom:16px}
+.marca img{width:40px;height:40px;border-radius:50%;box-shadow:0 0 0 2px var(--gold)}
+.marca b{color:var(--gold-soft);font-weight:600}
+.hero-pagina h1{font-size:1.85rem}
+.migas{font-size:.82rem;color:var(--muted);margin:0 2px 14px}
+.migas a{color:var(--muted)}
+.migas [aria-current]{color:var(--text);font-weight:600}
+.intro-misterios p{margin-bottom:10px;font-size:1rem}
+.intro-misterios a{color:var(--navy);font-weight:600}
+@media (prefers-color-scheme: dark){ .intro-misterios a{color:var(--gold-soft)} }
+.indice{margin:6px 0 0 1.3em;font-size:.95rem}
+.indice li{margin:4px 0}
+.indice li::marker{color:var(--gold);font-weight:700}
+.indice a{text-decoration-color:var(--line);text-underline-offset:3px}
+.misterio{padding:0;overflow:hidden;scroll-margin-top:12px}
+.misterio img{width:100%;height:auto;aspect-ratio:640/499;object-fit:cover}
+.misterio-cuerpo{padding:16px 20px 20px}
+.misterio-num{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:2px}
+.cita{margin:12px 0 12px;padding:4px 0 4px 14px;border-left:3px solid var(--gold);font-family:var(--serif);font-size:1.1rem;line-height:1.5}
+.cita p{font-style:italic}
+.cita cite{display:block;font-family:var(--sans);font-style:normal;font-size:.8rem;color:var(--muted);margin-top:4px}
+.fruto{font-size:.95rem;color:var(--muted)}
+.fruto strong{color:var(--text)}
+.app-bloque .btn{margin-top:4px}
+.app-otras{font-size:.85rem;color:var(--muted);text-align:center;margin-top:12px}
+.app-otras a{color:var(--navy);font-weight:600}
+@media (prefers-color-scheme: dark){ .app-otras a{color:var(--gold-soft)} }
+.otros-misterios{list-style:none;display:grid;gap:10px}
+.otros-misterios a{display:block;text-decoration:none;border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--card)}
+.otros-misterios b{display:block;font-size:1rem}
+.otros-misterios small{display:block;color:var(--muted);font-size:.82rem}
+
+/* Cómo rezar: dibujo del rosario (SVG propio; los colores siguen al modo oscuro) */
+.rosario{display:block;width:100%;max-width:330px;height:auto;margin:4px auto 6px}
+.r-cadena{stroke:var(--muted);stroke-width:1.2;opacity:.55}
+.r-cuenta{fill:var(--navy)}
+.r-grande{fill:var(--gold)}
+.r-medalla{fill:var(--card);stroke:var(--gold);stroke-width:2.5}
+.r-medalla-m{fill:var(--gold);font:700 14px var(--serif)}
+.r-cruz{fill:var(--navy)}
+.r-guia{stroke:var(--gold);stroke-width:1.2}
+.r-num{fill:var(--navy-900);stroke:var(--gold);stroke-width:1.5}
+.r-num-t{fill:#fff;font:700 14px var(--sans)}
+@media (prefers-color-scheme: dark){ .r-cuenta,.r-cruz{fill:var(--gold-soft)} .r-num{fill:var(--navy)} }
+.leyenda{list-style:none;display:grid;gap:6px;font-size:.92rem;margin-top:8px}
+.leyenda li{display:grid;grid-template-columns:28px 1fr;gap:8px;align-items:start}
+.n{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--navy-900);color:#fff;font-weight:700;font-size:.8rem;box-shadow:0 0 0 1.5px var(--gold)}
+
+/* Pasos con su oración desplegable */
+.pasos{list-style:none;display:grid;gap:16px}
+.pasos > li{display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start}
+.pasos h3{font-size:1.05rem;line-height:1.3;margin-bottom:4px}
+.pasos p{font-size:.95rem;margin-bottom:6px}
+.vuelta{background:var(--navy-100);border-radius:12px;padding:10px 12px;font-size:.93rem;font-weight:600;color:var(--navy)}
+@media (prefers-color-scheme: dark){ .vuelta{color:#e9edf4} }
+.oracion{border:1px solid var(--line);border-radius:12px;margin:6px 0;background:var(--card)}
+.oracion summary{cursor:pointer;padding:9px 12px;font-weight:600;font-size:.93rem;color:var(--navy);list-style-position:inside}
+@media (prefers-color-scheme: dark){ .oracion summary{color:var(--gold-soft)} }
+.oracion p{padding:0 12px 10px;font-family:var(--serif);font-size:1.05rem;line-height:1.55;margin:0}
+.oracion p.resp{border-left:3px solid var(--gold);margin:0 12px 10px;padding:0 0 0 10px}
+.nota{font-size:.85rem;color:var(--muted)}
+
+/* Tabla de los misterios de cada día */
+.tabla-dias{width:100%;border-collapse:collapse;font-size:.95rem}
+.tabla-dias th,.tabla-dias td{padding:9px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+.tabla-dias th{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.tabla-dias a{color:var(--navy);font-weight:600}
+@media (prefers-color-scheme: dark){ .tabla-dias a{color:var(--gold-soft)} }
+.tabla-dias .v{white-space:nowrap;font-size:.85rem}
+
+/* Preguntas frecuentes */
+.preguntas h3{font-size:1rem;margin:14px 0 4px}
+.preguntas h3:first-of-type{margin-top:4px}
+.preguntas p{font-size:.95rem;color:var(--text)}
+.preguntas a{color:var(--navy);font-weight:600}
+@media (prefers-color-scheme: dark){ .preguntas a{color:var(--gold-soft)} }
+
+/* Letanías: invocación (quien guía) y respuesta (todos, en dorado).
+   Dorado oscuro en modo claro para que se lea bien (contraste > 4,5). */
+.letanias,.intro-misterios{--resp:#7d5c10}
+@media (prefers-color-scheme: dark){ .letanias,.intro-misterios{--resp:var(--gold-soft)} }
+.foto{display:block;width:100%;height:auto;aspect-ratio:640/499;object-fit:cover;border-radius:12px;margin-bottom:14px}
+.resp-muestra{color:var(--resp);font-weight:700}
+.letanias{font-family:var(--serif);font-size:1.12rem;line-height:1.5}
+.letanias h2{font-family:var(--serif)}
+.letanias .v{display:block}
+.letanias .r{display:block;color:var(--resp);font-weight:600;padding-left:14px}
+.letanias .par{margin:6px 0 14px}
+.letanias .pares{list-style:none;display:grid;gap:8px;margin:0 0 16px}
+.letanias .responde{font-family:var(--sans);font-size:.9rem;background:var(--navy-100);border-radius:10px;padding:8px 12px;margin:18px 0 8px;color:var(--navy);position:sticky;top:6px;z-index:1}
+.letanias .responde b{color:var(--resp);font-size:1rem}
+@media (prefers-color-scheme: dark){ .letanias .responde{color:#e9edf4} }
+.letanias .lista{list-style:none;margin:0 0 6px}
+.letanias .lista li{padding:5px 0;border-bottom:1px solid var(--line)}
+.letanias .lista li:last-child{border-bottom:0}
+.marca-2020{color:var(--resp);font-size:.85rem}
+.letanias .nota{font-family:var(--sans);margin-bottom:16px}
+.otros-dias{margin-top:10px}
+.otros-dias a{color:var(--navy);font-weight:600}
+@media (prefers-color-scheme: dark){ .otros-dias a{color:var(--gold-soft)} }
+
+/* Rosario por los difuntos: hoja para imprimir */
+.centrado{text-align:center}
+.btn-imprimir{margin:0 auto;background:var(--navy);color:#fff}
+.formas td{font-size:.92rem;line-height:1.45}
+.formas td:first-child{font-weight:600;width:28%}
+.formas b{color:var(--resp,var(--navy))}
+.formas{--resp:#7d5c10}
+@media (prefers-color-scheme: dark){ .formas{--resp:var(--gold-soft)} }
+.letanias .v b{font-weight:700}
+.solo-imprimir{display:none}
+/* Solo en las páginas de contenido (body.con-barra): la portada se imprime como siempre */
+@media print{
+  .con-barra .hero,.con-barra .migas,.con-barra .barra-app,.con-barra footer,.con-barra .no-imprimir{display:none!important}
+  .con-barra .solo-imprimir{display:block}
+  .con-barra,.con-barra .card{background:#fff!important;color:#000!important}
+  .con-barra main{padding:0;max-width:none}
+  .con-barra .card{border:0;box-shadow:none;padding:0 0 10px;margin:0}
+  .con-barra .letanias,.con-barra .letanias .r,.con-barra .formas b,.con-barra .pasos h3,.con-barra h2{color:#000!important}
+  .con-barra .letanias .r{font-weight:700}
+  .con-barra .n{background:#fff;color:#000;box-shadow:0 0 0 1.5px #000}
+  .con-barra a{color:#000;text-decoration:none}
+  .con-barra .pasos > li,.con-barra .formas tr,.con-barra .par{break-inside:avoid}
+}
+
+/* Barra fija «Descarga la App» (abajo, siempre a mano en el móvil) */
+.barra-app{position:fixed;left:0;right:0;bottom:0;z-index:10;display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;
+  padding:10px 14px calc(10px + env(safe-area-inset-bottom));text-decoration:none;text-align:center;
+  background:linear-gradient(180deg,#e2be5c,var(--gold));color:var(--navy-900);box-shadow:0 -6px 20px rgba(0,0,0,.18);font-size:.98rem}
+.barra-app small{font-size:.78rem;opacity:.85}
+.con-barra footer{padding-bottom:84px}
+
+/* Pie */
+footer{max-width:680px;margin:0 auto;padding:0 16px 40px;text-align:center;font-size:.83rem;color:var(--muted)}
+footer p{margin-bottom:8px}
+footer a{color:var(--navy);font-weight:600}
+@media (prefers-color-scheme: dark){ footer a{color:var(--gold-soft)} }
+.sin-cookies{display:inline-flex;gap:6px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;margin:6px 0 12px;font-weight:600;color:var(--text)}
+.privacidad{text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:.8rem;line-height:1.5}
+
+/* Aparición suave al bajar (solo si el móvil no pide "reducir movimiento") */
+@media (prefers-reduced-motion: no-preference){
+  .aparece{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+  .aparece.visto{opacity:1;transform:none}
+}

@@ -1,0 +1,85 @@
+# Oraciones del Rosario: los MISMOS textos que la App y los vídeos
+# (App: app/src/main/assets/textos/o_*.txt), copiados el 13-12-2026.
+# Si se corrige una oración en la App, corregirla también aquí.
+#
+# partes: la primera la dice quien guía; la segunda (si la hay), todos.
+# Uso en una página: {% include oracion.html o="padrenuestro" %}
+
+senal_cruz:
+  nombre: La señal de la cruz
+  partes:
+    - "Por la señal de la Santa Cruz, de nuestros enemigos líbranos, Señor Dios nuestro. En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén."
+
+contricion:
+  nombre: Acto de contrición
+  partes:
+    - "Señor mío Jesucristo, Dios y Hombre verdadero, Creador, Padre y Redentor mío; por ser Vos quien sois, Bondad infinita, y porque os amo sobre todas las cosas, me pesa de todo corazón haberos ofendido."
+    - "También me pesa porque podéis castigarme con las penas del infierno. Ayudado de vuestra divina gracia, propongo firmemente nunca más pecar, confesarme y cumplir la penitencia que me fuere impuesta. Amén."
+
+credo:
+  nombre: Credo
+  partes:
+    - "Creo en Dios Padre, Todopoderoso, Creador del cielo y de la tierra. Y en Jesucristo, su único Hijo, Nuestro Señor, que fue concebido por obra y gracia del Espíritu Santo, nació de Santa María Virgen; padeció bajo el poder de Poncio Pilato, fue crucificado, muerto y sepultado, descendió a los infiernos; al tercer día resucitó entre los muertos, subió a los cielos y está sentado a la derecha de Dios Padre, Todopoderoso. Desde allí ha de venir a juzgar a vivos y a muertos. Creo en el Espíritu Santo, la Santa Iglesia Católica, la comunión de los santos, el perdón de los pecados, la resurrección de la carne y la vida eterna. Amén."
+
+abre:
+  nombre: Introducción
+  partes:
+    - "Abre, Tú, Señor, mis labios."
+    - "Y mi boca cantará tus alabanzas."
+
+ven:
+  nombre: Introducción
+  partes:
+    - "Ven, oh Dios, en mi ayuda."
+    - "Apresúrate, Señor, a socorrerme."
+
+padrenuestro:
+  nombre: Padrenuestro
+  partes:
+    - "Padre nuestro, que estás en el cielo, santificado sea tu Nombre; venga a nosotros tu reino; hágase tu voluntad en la tierra como en el cielo."
+    - "Danos hoy nuestro pan de cada día; perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden; no nos dejes caer en la tentación, y líbranos del mal. Amén."
+
+avemaria:
+  nombre: Avemaría
+  partes:
+    - "Dios te salve, María, llena eres de gracia; el Señor es contigo; bendita Tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús."
+    - "Santa María, Madre de Dios, ruega por nosotros, pecadores, ahora y en la hora de nuestra muerte. Amén."
+
+gloria:
+  nombre: Gloria
+  partes:
+    - "Gloria al Padre, y al Hijo, y al Espíritu Santo."
+    - "Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén."
+
+madre_gracia:
+  nombre: María, Madre de gracia
+  partes:
+    - "María, Madre de gracia, Madre de misericordia."
+    - "Defiéndenos de nuestros enemigos y ampáranos ahora y en la hora de nuestra muerte. Amén."
+
+oh_jesus:
+  nombre: Oh Jesús mío
+  partes:
+    - "¡Oh Jesús mío, perdona nuestros pecados, líbranos del fuego del infierno, y lleva a todas las almas al cielo, especialmente a las más necesitadas de tu misericordia!"
+
+salve:
+  nombre: Salve
+  partes:
+    - "Dios te salve, Reina y Madre de misericordia, vida, dulzura y esperanza nuestra; Dios te salve. A Ti llamamos los desterrados hijos de Eva; a Ti suspiramos, gimiendo y llorando, en este valle de lágrimas. Ea, pues, Señora, abogada nuestra, vuelve a nosotros esos tus ojos misericordiosos."
+    - "Y, después de este destierro, muéstranos a Jesús, fruto bendito de tu vientre. ¡Oh clementísima, oh piadosa, oh dulce Virgen María! Ruega por nosotros, Santa Madre de Dios, para que seamos dignos de alcanzar las promesas de Nuestro Señor Jesucristo. Amén."
+
+bajo_tu_amparo:
+  nombre: Bajo tu amparo
+  partes:
+    - "Bajo tu amparo nos acogemos, santa Madre de Dios; no desoigas nuestras súplicas en las necesidades que te presentamos, antes bien, líbranos de todo peligro, ¡oh siempre Virgen, gloriosa y bendita!"
+
+concedenos:
+  nombre: Oración final
+  partes:
+    - "Concédenos, Señor Dios, a nosotros tus siervos, gozar de perpetua salud de alma y cuerpo; y, por la gloriosa intercesión de la bienaventurada siempre Virgen María, líbranos de las tristezas presentes y concédenos la eterna alegría. Por Jesucristo, nuestro Señor. Amén."
+
+ave_purisima:
+  nombre: Ave María Purísima
+  partes:
+    - "Ave María Purísima."
+    - "Sin pecado concebida."

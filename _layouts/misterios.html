@@ -1,0 +1,50 @@
+---
+# Página de un grupo de misterios. Todo sale de _data/misterios.yml y _data/videos.yml;
+# la página solo dice qué grupo es (grupo: gozosos) y su título y descripción.
+layout: pagina
+---
+{%- assign g = site.data.misterios[page.grupo] -%}
+{%- assign ord = site.data.misterios.ordinales -%}
+  <section class="card intro-misterios">
+    <p>{{ g.intro }}</p>
+    <p>En cada misterio se reza un <strong>Padrenuestro</strong>, diez <strong>Avemarías</strong> y un <strong>Gloria</strong>. Si es la primera vez, mira <a href="{{ '/como-rezar-el-rosario/' | relative_url }}">cómo rezar el Rosario paso a paso</a>.</p>
+    <ol class="indice">
+{%- for m in g.lista %}
+      <li><a href="#misterio-{{ forloop.index }}">{{ m.nombre }}</a></li>
+{%- endfor %}
+    </ol>
+  </section>
+
+{%- for m in g.lista %}
+  <article class="card misterio" id="misterio-{{ forloop.index }}">
+    <img src="{{ '/misterios/' | append: page.grupo | append: '-' | append: forloop.index | append: '.webp' | relative_url }}" width="640" height="499" alt="{{ m.nombre }}"{% unless forloop.first %} loading="lazy"{% endunless %}>
+    <div class="misterio-cuerpo">
+      <p class="misterio-num">{{ ord[forloop.index0] }} misterio {{ g.adjetivo }}</p>
+      <h2>{{ m.nombre }}</h2>
+      <blockquote class="cita"><p>«{{ m.versiculo }}»</p><cite>{{ m.cita }}</cite></blockquote>
+      <p class="fruto"><strong>Fruto del misterio:</strong> {{ m.fruto }}.</p>
+    </div>
+  </article>
+{%- endfor %}
+
+  <section class="card">
+    <h2>Rézalo con el vídeo</h2>
+    <p class="intro">El Rosario completo, con voz y texto, unos 29 minutos.</p>
+    <div class="videos">
+{%- for d in g.dias %}{% capture titulo_video %}Santo Rosario del {{ d }}{% endcapture %}
+      {% include video.html dia=d titulo=titulo_video %}
+{%- endfor %}
+    </div>
+  </section>
+
+  {% include boton-app.html campana=page.campana %}
+
+  <section class="card">
+    <h2>Los otros misterios</h2>
+    <ul class="otros-misterios">
+{%- for clave in site.data.misterios.orden %}{% if clave != page.grupo %}{% assign o = site.data.misterios[clave] %}
+      <li><a href="{{ o.url | relative_url }}"><b>{{ o.nombre }}</b><small>{{ o.dias_texto }}</small></a></li>
+{%- endif %}{% endfor %}
+      <li><a href="{{ '/como-rezar-el-rosario/' | relative_url }}"><b>Cómo rezar el Rosario</b><small>Paso a paso, con las oraciones</small></a></li>
+    </ul>
+  </section>

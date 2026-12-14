@@ -1,4 +1,35 @@
-# Configuración de GitHub Pages
-# Evita que el README se publique como página web en rezoelsantorosario.app/README.html
+# Configuración de GitHub Pages (Jekyll)
+# Plan de la web: PLAN_Paginas_Web_SEO.md (fuera de este repositorio).
+#
+# REGLA NO NEGOCIABLE: la web no usa cookies, no rastrea y no recoge ningún dato
+# de los visitantes. Nada de analítica, almacenamiento en el dispositivo,
+# reproductores incrustados ni recursos de otros servidores.
+
+url: https://rezoelsantorosario.app
+# Vacío a propósito (14-12-2026): si falta, el complemento github-metadata lo calcula
+# solo y, al compilar sin conexión con GitHub, ponía /pages/pmartimor/SantoRosario
+# delante de todas las direcciones (sitemap y enlaces).
+baseurl: ""
+
+# Ojo: NO usar «title» ni «lang» aquí. El tema de GitHub los pone en
+# privacy-policy (la política de Google Play) y cambiaría su aspecto.
+nombre_web: Rezo el Santo Rosario
+idioma: es
+
+# sitemap.xml (complemento oficial de GitHub Pages): lista las páginas para Google.
+# Las páginas de enlace quedan fuera (ver «defaults», abajo). Desde el 14-12-2026.
+plugins:
+  - jekyll-sitemap
+
 exclude:
-  - README.md
+  - README.md      # que no se publique como rezoelsantorosario.app/README.html
+  - 1.5            # carpeta de trabajo, no se sube
+
+defaults:
+  # Páginas de enlace que usa la App: no se tocan y quedan fuera del sitemap
+  - scope: { path: "whatsapp.html" }
+    values: { sitemap: false }
+  - scope: { path: "youtube.html" }
+    values: { sitemap: false }
+  - scope: { path: "tiktok.html" }
+    values: { sitemap: false }

@@ -1,0 +1,231 @@
+# GENERADO por Redes\Web\jekyll-local\letanias_web.py a partir de los textos de la App.
+# No editar a mano: corregir en la App y volver a ejecutar el script.
+# v = lo que dice quien guía; r = la respuesta de todos; nueva = invocación añadida en 2020.
+{
+ "apertura": {
+  "v": "Dígnate escuchar mis alabanzas, ¡oh Virgen santísima!",
+  "r": "Y dame la fuerza contra tus enemigos."
+ },
+ "inicio": [
+  {
+   "v": "Señor, ten piedad",
+   "r": "Señor, ten piedad"
+  },
+  {
+   "v": "Cristo, ten piedad",
+   "r": "Cristo, ten piedad"
+  },
+  {
+   "v": "Señor, ten piedad",
+   "r": "Señor, ten piedad"
+  },
+  {
+   "v": "Cristo, óyenos",
+   "r": "Cristo, óyenos"
+  },
+  {
+   "v": "Cristo, escúchanos",
+   "r": "Cristo, escúchanos"
+  }
+ ],
+ "trinidad": {
+  "respuesta": "Ten misericordia de nosotros",
+  "lista": [
+   "Dios Padre celestial",
+   "Dios Hijo, Redentor del mundo",
+   "Dios Espíritu Santo",
+   "Trinidad Santa, un solo Dios"
+  ]
+ },
+ "maria": {
+  "respuesta": "Ruega por nosotros",
+  "lista": [
+   {
+    "v": "Santa María"
+   },
+   {
+    "v": "Santa Madre de Dios"
+   },
+   {
+    "v": "Santa Virgen de las Vírgenes"
+   },
+   {
+    "v": "Madre de Cristo"
+   },
+   {
+    "v": "Madre de la Iglesia"
+   },
+   {
+    "v": "Madre de la misericordia",
+    "nueva": true
+   },
+   {
+    "v": "Madre de la divina gracia"
+   },
+   {
+    "v": "Madre de la esperanza",
+    "nueva": true
+   },
+   {
+    "v": "Madre purísima"
+   },
+   {
+    "v": "Madre castísima"
+   },
+   {
+    "v": "Madre intacta"
+   },
+   {
+    "v": "Madre incorrupta"
+   },
+   {
+    "v": "Madre inmaculada"
+   },
+   {
+    "v": "Madre amable"
+   },
+   {
+    "v": "Madre admirable"
+   },
+   {
+    "v": "Madre del buen consejo"
+   },
+   {
+    "v": "Madre del Creador"
+   },
+   {
+    "v": "Madre del Salvador"
+   },
+   {
+    "v": "Virgen prudentísima"
+   },
+   {
+    "v": "Virgen digna de veneración"
+   },
+   {
+    "v": "Virgen digna de alabanza"
+   },
+   {
+    "v": "Virgen poderosa"
+   },
+   {
+    "v": "Virgen clemente"
+   },
+   {
+    "v": "Virgen fiel"
+   },
+   {
+    "v": "Espejo de justicia"
+   },
+   {
+    "v": "Trono de la sabiduría"
+   },
+   {
+    "v": "Causa de nuestra alegría"
+   },
+   {
+    "v": "Vaso espiritual"
+   },
+   {
+    "v": "Vaso venerable"
+   },
+   {
+    "v": "Vaso insigne de devoción"
+   },
+   {
+    "v": "Rosa mística"
+   },
+   {
+    "v": "Torre de David"
+   },
+   {
+    "v": "Torre de marfil"
+   },
+   {
+    "v": "Casa de oro"
+   },
+   {
+    "v": "Arca de la Alianza"
+   },
+   {
+    "v": "Puerta del cielo"
+   },
+   {
+    "v": "Estrella de la mañana"
+   },
+   {
+    "v": "Salud de los enfermos"
+   },
+   {
+    "v": "Refugio de los pecadores"
+   },
+   {
+    "v": "Consuelo de los migrantes",
+    "nueva": true
+   },
+   {
+    "v": "Consuelo de los afligidos"
+   },
+   {
+    "v": "Auxilio de los cristianos"
+   },
+   {
+    "v": "Reina de los Ángeles"
+   },
+   {
+    "v": "Reina de los Patriarcas"
+   },
+   {
+    "v": "Reina de los Profetas"
+   },
+   {
+    "v": "Reina de los Apóstoles"
+   },
+   {
+    "v": "Reina de los Mártires"
+   },
+   {
+    "v": "Reina de los Confesores"
+   },
+   {
+    "v": "Reina de las Vírgenes"
+   },
+   {
+    "v": "Reina de todos los Santos"
+   },
+   {
+    "v": "Reina concebida sin pecado original"
+   },
+   {
+    "v": "Reina asunta al Cielo"
+   },
+   {
+    "v": "Reina del Santísimo Rosario"
+   },
+   {
+    "v": "Reina de la familia"
+   },
+   {
+    "v": "Reina de la paz"
+   }
+  ]
+ },
+ "cordero": [
+  {
+   "v": "Cordero de Dios, que quitas el pecado del mundo",
+   "r": "Perdónanos, Señor"
+  },
+  {
+   "v": "Cordero de Dios, que quitas el pecado del mundo",
+   "r": "Escúchanos, Señor"
+  },
+  {
+   "v": "Cordero de Dios, que quitas el pecado del mundo",
+   "r": "Ten piedad de nosotros"
+  }
+ ],
+ "cierre": {
+  "v": "Ruega por nosotros, Santa Madre de Dios",
+  "r": "Para que seamos dignos de alcanzar las promesas de nuestro Señor Jesucristo. Amén."
+ }
+}

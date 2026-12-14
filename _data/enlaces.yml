@@ -1,0 +1,53 @@
+# Tiendas y redes: un solo sitio para cambiarlos.
+# Si cambia una dirección, se cambia aquí y se actualiza en todas las páginas.
+
+tiendas:
+  play: https://play.google.com/store/apps/details?id=com.pmartimor.rosario
+  appgallery: https://appgallery.huawei.com/app/C119245943
+  uptodown: https://com-pmartimor-rosario.uptodown.com/android
+
+correo: rezoelsantorosarioapp@gmail.com
+
+# En el orden en que salen en «Reza con nosotros» y en los datos para Google.
+# icono / color: el circulito de cada red en la portada.
+redes:
+  - nombre: YouTube
+    url: https://www.youtube.com/@rezoelsantorosario
+    usuario: "@rezoelsantorosario"
+    icono: "▶"
+    color: "#e62117"
+  - nombre: WhatsApp
+    url: https://whatsapp.com/channel/0029VbDlwhP5q08bgFnjLP3h
+    usuario: Canal
+    icono: W
+    color: "#25a35a"
+  - nombre: Facebook
+    url: https://www.facebook.com/share/1DRDQajLeg/
+    usuario: Rezo el Santo Rosario
+    icono: f
+    color: "#1877f2"
+  - nombre: Instagram
+    url: https://www.instagram.com/rezoelsantorosario/
+    usuario: "@rezoelsantorosario"
+    icono: "◎"
+    color: "linear-gradient(45deg,#f58529,#dd2a7b,#8134af)"
+  - nombre: TikTok
+    url: https://www.tiktok.com/@rezoelsantorosario
+    usuario: "@rezoelsantorosario"
+    icono: "♪"
+    color: "#111"
+  - nombre: Threads
+    url: https://www.threads.com/@rezoelsantorosario
+    usuario: "@rezoelsantorosario"
+    icono: "@"
+    color: "#111"
+  - nombre: X
+    url: https://x.com/elrosariorezo
+    usuario: "@elrosariorezo"
+    icono: X
+    color: "#111"
+  - nombre: Pinterest
+    url: https://pin.it/3VQxt5tyB
+    usuario: Rezo el Santo Rosario
+    icono: P
+    color: "#e60023"

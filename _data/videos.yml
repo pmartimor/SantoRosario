@@ -1,0 +1,72 @@
+# Los 7 vídeos largos del Rosario en YouTube (canal @rezoelsantorosario).
+# Un solo sitio para cambiarlos: si se sustituye un vídeo, se cambia aquí su «id».
+#
+# id:        lo que va detrás de «watch?v=» en la dirección del vídeo.
+# letanias:  segundo en que empiezan las letanías (de CAPITULOS_tras_recorte.md).
+# subido / duracion: para los datos que lee Google (VideoObject).
+# miniatura: imagen propia, servida desde esta web (nunca desde los servidores de YouTube).
+#
+# Datos del 13-12-2026, tomados de las estadísticas exportadas de YouTube Studio
+# (versiones renovadas del 02-12-2026 y el viernes nuevo del 09-12-2026).
+# El orden es el de JavaScript: 0 = domingo, 1 = lunes… 6 = sábado.
+
+dias:
+  - dia: domingo
+    misterios: gloriosos
+    titulo: "Santo Rosario de hoy, domingo — Misterios Gloriosos"
+    id: dYSULjD8uhU
+    subido: 2026-12-02
+    duracion: PT28M51S
+    letanias: 1282
+    miniatura: /videos/domingo.webp
+  - dia: lunes
+    misterios: gozosos
+    titulo: "Santo Rosario de hoy, lunes — Misterios Gozosos"
+    id: fTV24xho1G8
+    subido: 2026-12-02
+    duracion: PT28M51S
+    letanias: 1283
+    miniatura: /videos/lunes.webp
+  - dia: martes
+    misterios: dolorosos
+    titulo: "Santo Rosario de hoy, martes — Misterios Dolorosos"
+    id: SoVE1whUGCQ
+    subido: 2026-12-02
+    duracion: PT28M50S
+    letanias: 1281
+    miniatura: /videos/martes.webp
+  - dia: miércoles
+    misterios: gloriosos
+    titulo: "Santo Rosario de hoy, miércoles — Misterios Gloriosos"
+    id: VYbTvQ-gc0s
+    subido: 2026-12-02
+    duracion: PT28M51S
+    letanias: 1282
+    miniatura: /videos/miercoles.webp
+  - dia: jueves
+    misterios: luminosos
+    titulo: "Santo Rosario de hoy, jueves — Misterios Luminosos"
+    id: 4qZCNmQZtm4
+    subido: 2026-12-02
+    duracion: PT28M48S
+    letanias: 1280
+    miniatura: /videos/jueves.webp
+  - dia: viernes
+    misterios: dolorosos
+    titulo: "Santo Rosario de hoy, viernes — Misterios Dolorosos"
+    id: WWSppicfWgk
+    subido: 2026-12-09
+    duracion: PT28M50S
+    letanias: 1281
+    miniatura: /videos/viernes.webp
+  - dia: sábado
+    misterios: gozosos
+    titulo: "Santo Rosario de hoy, sábado — Misterios Gozosos"
+    id: cHnOz3n08wM
+    subido: 2026-12-02
+    duracion: PT28M51S
+    letanias: 1283
+    miniatura: /videos/sabado.webp
+
+# Lista «Santo Rosario completo» (no cambia aunque se sustituyan los vídeos)
+lista: https://www.youtube.com/playlist?list=PLDbwRuiZpVOA

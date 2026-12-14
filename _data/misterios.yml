@@ -1,0 +1,130 @@
+# Los cuatro grupos de misterios: un solo sitio para sus textos.
+# Las páginas /misterios-gozosos/ etc. se montan solas con estos datos
+# (plantilla _layouts/misterios.html).
+#
+# nombre:    como en la App y en los vídeos (assets/textos/m_*.txt).
+# cita:      referencia bíblica; versiculo: texto según la Biblia de la Conferencia
+#            Episcopal Española. ⚠️ Revisar antes de publicar (13-12-2026).
+# fruto:     fruto o virtud que se pide en cada misterio, según la tradición.
+# imagen:    /misterios/<grupo>-<n>.webp (de las propias de los vídeos).
+
+# Orden tradicional (san Juan Pablo II, Rosarium Virginis Mariae)
+orden: [gozosos, luminosos, dolorosos, gloriosos]
+
+gozosos:
+  nombre: Misterios Gozosos
+  adjetivo: gozoso
+  dias: [lunes, sábado]
+  dias_texto: Lunes y sábado
+  url: /misterios-gozosos/
+  intro: "Los Misterios Gozosos contemplan la infancia de Jesús: desde el anuncio del ángel a María hasta el Niño hallado en el Templo. Se rezan los lunes y los sábados."
+  lista:
+    - nombre: La Encarnación del Hijo de Dios
+      cita: Lc 1,38
+      versiculo: "He aquí la esclava del Señor; hágase en mí según tu palabra."
+      fruto: la humildad
+    - nombre: La Visitación de la Virgen María
+      cita: Lc 1,42
+      versiculo: "¡Bendita tú entre las mujeres, y bendito el fruto de tu vientre!"
+      fruto: la caridad con el prójimo
+    - nombre: El Nacimiento del Hijo de Dios
+      cita: Lc 2,7
+      versiculo: "Lo envolvió en pañales y lo recostó en un pesebre, porque no había sitio para ellos en la posada."
+      fruto: el desprendimiento de las cosas del mundo
+    - nombre: La presentación de Jesús en el Templo
+      cita: Lc 2,30
+      versiculo: "Mis ojos han visto a tu Salvador."
+      fruto: la obediencia y la pureza
+    - nombre: El Niño Jesús perdido y hallado en el Templo
+      cita: Lc 2,49
+      versiculo: "¿Por qué me buscabais? ¿No sabíais que yo debía estar en las cosas de mi Padre?"
+      fruto: buscar a Jesús en todas las cosas
+
+dolorosos:
+  nombre: Misterios Dolorosos
+  adjetivo: doloroso
+  dias: [martes, viernes]
+  dias_texto: Martes y viernes
+  url: /misterios-dolorosos/
+  intro: "Los Misterios Dolorosos acompañan a Jesús en su Pasión, desde la oración en el huerto de los Olivos hasta su muerte en la Cruz. Se rezan los martes y los viernes."
+  lista:
+    - nombre: La oración en el huerto
+      cita: Lc 22,42
+      versiculo: "Padre, si quieres, aparta de mí este cáliz; pero que no se haga mi voluntad, sino la tuya."
+      fruto: la conformidad con la voluntad de Dios
+    - nombre: La flagelación del Señor
+      cita: Jn 19,1
+      versiculo: "Entonces Pilato tomó a Jesús y lo mandó azotar."
+      fruto: la mortificación de los sentidos
+    - nombre: La coronación de espinas
+      cita: Jn 19,2
+      versiculo: "Y los soldados trenzaron una corona de espinas, se la pusieron en la cabeza…"
+      fruto: la humildad ante las humillaciones
+    - nombre: La Cruz a cuestas
+      cita: Jn 19,17
+      versiculo: "Y, cargando él mismo con la cruz, salió al sitio llamado «de la Calavera»…"
+      fruto: la paciencia en las pruebas
+    - nombre: Jesús muere en la Cruz
+      cita: Lc 23,46
+      versiculo: "Padre, a tus manos encomiendo mi espíritu."
+      fruto: el perdón y la perseverancia
+
+gloriosos:
+  nombre: Misterios Gloriosos
+  adjetivo: glorioso
+  dias: [miércoles, domingo]
+  dias_texto: Miércoles y domingo
+  url: /misterios-gloriosos/
+  intro: "Los Misterios Gloriosos celebran la Resurrección de Jesús y la gloria de María: de la mañana de Pascua a su coronación como Reina del cielo. Se rezan los miércoles y los domingos."
+  lista:
+    - nombre: La gloriosa Resurrección del Hijo de Dios
+      cita: Lc 24,5-6
+      versiculo: "¿Por qué buscáis entre los muertos al que vive? No está aquí. Ha resucitado."
+      fruto: la fe
+    - nombre: La Ascensión del Señor
+      cita: Lc 24,51
+      versiculo: "Y mientras los bendecía, se separó de ellos, y era llevado hacia el cielo."
+      fruto: la esperanza y el deseo del cielo
+    - nombre: La venida del Espíritu Santo
+      cita: Hch 2,4
+      versiculo: "Se llenaron todos de Espíritu Santo."
+      fruto: el amor a Dios y los dones del Espíritu Santo
+    - nombre: La Asunción de Nuestra Señora
+      cita: Lc 1,48
+      versiculo: "Desde ahora me felicitarán todas las generaciones."
+      fruto: la devoción a María y la gracia de una buena muerte
+    - nombre: La Coronación de María Santísima
+      cita: Ap 12,1
+      versiculo: "Una gran señal apareció en el cielo: una mujer vestida del sol, y la luna bajo sus pies, y una corona de doce estrellas sobre su cabeza."
+      fruto: la confianza en la intercesión de María
+
+luminosos:
+  nombre: Misterios Luminosos
+  adjetivo: luminoso
+  dias: [jueves]
+  dias_texto: Jueves
+  url: /misterios-luminosos/
+  intro: "Los Misterios Luminosos recorren la vida pública de Jesús, del Bautismo en el Jordán a la institución de la Eucaristía. Los propuso san Juan Pablo II en 2002, en la carta Rosarium Virginis Mariae, y se rezan los jueves."
+  lista:
+    - nombre: El Bautismo de Jesús
+      cita: Mt 3,17
+      versiculo: "Este es mi Hijo amado, en quien me complazco."
+      fruto: la fidelidad a las promesas del bautismo
+    - nombre: Las Bodas de Caná
+      cita: Jn 2,5
+      versiculo: "Haced lo que él os diga."
+      fruto: ir a Jesús por María
+    - nombre: El Anuncio del Reino de Dios
+      cita: Mc 1,15
+      versiculo: "Se ha cumplido el tiempo y está cerca el reino de Dios. Convertíos y creed en el Evangelio."
+      fruto: la conversión
+    - nombre: La Transfiguración de Jesús
+      cita: Lc 9,35
+      versiculo: "Este es mi Hijo, el Elegido, escuchadlo."
+      fruto: el deseo de santidad
+    - nombre: La institución de la Eucaristía
+      cita: Lc 22,19
+      versiculo: "Esto es mi cuerpo, que se entrega por vosotros; haced esto en memoria mía."
+      fruto: el amor a la Eucaristía
+
+ordinales: [Primer, Segundo, Tercer, Cuarto, Quinto]

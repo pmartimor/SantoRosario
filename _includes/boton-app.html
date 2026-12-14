@@ -1,0 +1,17 @@
+{%- comment -%}
+  Bloque «Descarga la App» con enlace a Google Play MEDIDO por página (campaña).
+  Uso: {% include boton-app.html campana="gozosos" %}
+  Play Console cuenta las instalaciones de cada campaña. Es un enlace normal:
+  la web no guarda ni envía nada (regla de privacidad del plan, apartado 0.1).
+{%- endcomment -%}
+{%- assign t = site.data.enlaces.tiendas -%}
+{%- capture play -%}{{ t.play }}&amp;referrer=utm_source%3Dweb%26utm_campaign%3D{{ include.campana }}{%- endcapture -%}
+<section class="card app-bloque">
+  <h2>Reza con la App, también sin internet</h2>
+  <p class="intro">Gratis, sin anuncios y sin registro. Con audio y texto, para rezar el Rosario cada día aunque no tengas cobertura.</p>
+  <a class="btn btn-principal" href="{{ play }}" target="_blank" rel="noopener noreferrer">
+    <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15a1 1 0 0 0 1.52.85l12-7.5a1 1 0 0 0 0-1.7l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>
+    <span class="btn-texto">Descargar gratis en Google Play<small>Para móviles Android</small></span>
+  </a>
+  <p class="app-otras">¿Sin Google Play? <a href="{{ t.appgallery }}" target="_blank" rel="noopener noreferrer">AppGallery (Huawei)</a> · <a href="{{ t.uptodown }}" target="_blank" rel="noopener noreferrer">Uptodown</a></p>
+</section>

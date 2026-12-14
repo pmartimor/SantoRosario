@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="{{ site.idioma }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+{%- if page.noindex %}
+    <meta name="robots" content="noindex">
+{%- endif %}
+    <title>{{ page.title }}</title>
+    <meta name="description" content="{{ page.description | escape }}">
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <meta name="theme-color" content="{{ page.theme_color | default: '#0f2440' }}">
+
+    <!-- Icono de la pestaña y del acceso directo en iPhone -->
+    <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ '/favicon-32.png' | relative_url }}">
+    <link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}">
+{%- if page.og %}
+
+    <!-- Vista previa al compartir (WhatsApp, Facebook, Telegram, X...) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:site_name" content="{{ site.nombre_web }}">
+    <meta property="og:url" content="{{ page.url | absolute_url }}">
+    <meta property="og:title" content="{{ page.og.titulo | default: page.title | escape }}">
+    <meta property="og:description" content="{{ page.og.descripcion | default: page.description | escape }}">
+    <meta property="og:image" content="{{ page.og.imagen | default: '/og-image.png' | absolute_url }}">
+{%- unless page.og.imagen %}
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+{%- endunless %}
+    <meta property="og:image:alt" content="{{ page.og.imagen_alt | escape }}">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{ page.og.titulo | default: page.title | escape }}">
+    <meta name="twitter:description" content="{{ page.og.descripcion | default: page.description | escape }}">
+    <meta name="twitter:image" content="{{ page.og.imagen | default: '/og-image.png' | absolute_url }}">
+{%- endif %}
+{%- if page.jsonld %}
+
+    <!-- Datos estructurados para Google -->
+{% include {{ page.jsonld }} %}
+{%- endif %}
+    <!--
+      Plantilla común de la web (Jekyll). REGLA NO NEGOCIABLE: sin cookies, sin
+      almacenamiento (ni localStorage), sin enviar nada y sin cargar nada de fuera
+      (ni fuentes, ni scripts, ni imágenes, ni reproductores de otros servidores).
+    -->
+    <style>
+{% include {{ page.estilos | default: "css/estilos.css" }} %}
+</style>
+</head>
+<body{% if layout.barra %} class="con-barra"{% endif %}>
+{{ content }}
+{%- unless page.pie == false %}
+{% include pie.html %}
+{%- endunless %}
+{%- if page.script %}
+
+<script>
+{% include {{ page.script }} %}
+</script>
+{%- endif %}
+</body>
+</html>

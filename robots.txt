@@ -1,0 +1,6 @@
+# rezoelsantorosario.app: todos los buscadores pueden leer toda la web.
+# Las páginas de enlace de la App (whatsapp, youtube, tiktok) llevan su propio «noindex».
+User-agent: *
+Allow: /
+
+Sitemap: https://rezoelsantorosario.app/sitemap.xml

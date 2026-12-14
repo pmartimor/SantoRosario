@@ -1,0 +1,21 @@
+{%- comment -%}
+  Tarjeta de vídeo: miniatura propia + ▶ + título. Es un ENLACE normal que abre
+  YouTube (en el móvil, la app). No hay reproductor dentro de la web, a propósito:
+  regla de privacidad del plan (sin cookies ni almacenamiento de terceros).
+
+  Uso:
+    {% include video.html dia="lunes" %}
+    {% include video.html dia="lunes" desde="letanias" titulo="Letanías de la Virgen" %}
+  dia:    como en _data/videos.yml (domingo, lunes, martes, miércoles, jueves, viernes, sábado)
+  desde:  "letanias" para que empiece en las letanías (opcional)
+  titulo: texto de la tarjeta (opcional; si no, el título del vídeo)
+{%- endcomment -%}
+{%- assign v = site.data.videos.dias | where: "dia", include.dia | first -%}
+{%- capture enlace -%}https://www.youtube.com/watch?v={{ v.id }}{% if include.desde == "letanias" %}&amp;t={{ v.letanias }}s{% endif %}{%- endcapture -%}
+<a class="video" href="{{ enlace }}" target="_blank" rel="noopener noreferrer">
+  <span class="video-img">
+    <img src="{{ v.miniatura | relative_url }}" width="640" height="360" loading="lazy" alt="">
+    <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span>
+  </span>
+  <span class="video-texto"><b>{{ include.titulo | default: v.titulo }}</b><small>▶ Se abre en YouTube</small></span>
+</a>

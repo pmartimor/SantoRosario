@@ -1,0 +1,32 @@
+{%- assign e = site.data.enlaces -%}
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MobileApplication",
+      "name": "Santo Rosario sin Internet",
+      "operatingSystem": "Android",
+      "applicationCategory": "LifestyleApplication",
+      "inLanguage": "es",
+      "url": "{{ '/' | absolute_url }}",
+      "image": "{{ '/ico1.webp' | absolute_url }}",
+      "screenshot": [
+        "{{ '/01.webp' | absolute_url }}",
+        "{{ '/02.webp' | absolute_url }}",
+        "{{ '/03.webp' | absolute_url }}"
+      ],
+      "description": "App gratuita para rezar el Santo Rosario sin conexión a internet, con audio y texto sincronizados, sin anuncios y sin registro.",
+      "installUrl": "{{ e.tiendas.play }}",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+      "author": {
+        "@type": "Organization",
+        "name": "Agrupación Santo Rosario",
+        "url": "{{ '/' | absolute_url }}",
+        "email": "{{ e.correo }}",
+        "sameAs": [
+{%- for r in e.redes %}
+          "{{ r.url }}"{% unless forloop.last %},{% endunless %}
+{%- endfor %}
+        ]
+      }
+    }
+    </script>

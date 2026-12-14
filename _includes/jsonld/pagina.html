@@ -1,0 +1,46 @@
+{%- comment -%}
+  Datos para Google de una página de contenido: WebPage + migas de pan
+  (+ los vídeos de page.videos, por día). Solo texto: no carga nada.
+  Cabecera de la página: jsonld: jsonld/pagina.html · imagen: /… · videos: [lunes]
+{%- endcomment -%}
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "{{ page.url | absolute_url }}",
+          "url": "{{ page.url | absolute_url }}",
+          "name": {{ page.title | jsonify }},
+          "description": {{ page.description | jsonify }},
+          "inLanguage": "es",
+{%- if page.imagen %}
+          "primaryImageOfPage": "{{ page.imagen | absolute_url }}",
+{%- endif %}
+          "isPartOf": { "@type": "WebSite", "name": {{ site.nombre_web | jsonify }}, "url": "{{ '/' | absolute_url }}" }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "{{ '/' | absolute_url }}" },
+{%- for m in page.migas %}
+            { "@type": "ListItem", "position": {{ forloop.index | plus: 1 }}, "name": {{ m.nombre | jsonify }}, "item": "{{ m.url | absolute_url }}" },
+{%- endfor %}
+            { "@type": "ListItem", "position": {{ page.migas | size | plus: 2 }}, "name": {{ page.miga | default: page.h1 | jsonify }}, "item": "{{ page.url | absolute_url }}" }
+          ]
+        }
+{%- for d in page.videos %}{% assign v = site.data.videos.dias | where: "dia", d | first %},
+        {
+          "@type": "VideoObject",
+          "name": {{ v.titulo | jsonify }},
+          "description": {{ "Rosario completo del " | append: d | append: ": las oraciones con voz y texto, los cinco misterios y las letanías." | jsonify }},
+          "thumbnailUrl": "{{ v.miniatura | absolute_url }}",
+          "uploadDate": "{{ v.subido | date: '%Y-%m-%d' }}",
+          "duration": "{{ v.duracion }}",
+          "embedUrl": "https://www.youtube.com/embed/{{ v.id }}",
+          "url": "https://www.youtube.com/watch?v={{ v.id }}"
+        }
+{%- endfor %}
+      ]
+    }
+    </script>

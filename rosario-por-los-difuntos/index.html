@@ -1,0 +1,106 @@
+---
+# Rosario por los difuntos. Fuentes y decisiones: PLAN_Paginas_Web_SEO.md, apartado 6.6.
+# Textos revisados por un sacerdote y aprobados por el equipo (14-12-2026). Cualquier cambio
+# en las oraciones, que lo vuelva a revisar.
+# Solo oraciones tradicionales; nada copiado del Ritual de exequias (tiene derechos).
+layout: pagina
+campana: difuntos
+title: "Rosario por los difuntos: cómo se reza y oraciones"
+description: "Cómo rezar el Rosario por un difunto en el tanatorio o en casa: la jaculatoria «Dale, Señor, el descanso eterno», la oración final, qué es el novenario y una hoja para imprimir."
+h1: "Rosario por los difuntos"
+h1_sub: "Cómo se reza"
+og:
+  imagen_alt: "Icono de la app Santo Rosario sin Internet"
+jsonld: jsonld/pagina.html
+migas:
+  - nombre: Cómo rezar el Rosario
+    url: /como-rezar-el-rosario/
+---
+  <section class="card intro-misterios no-imprimir">
+    <p>Rezar por quienes han muerto es una forma de seguir queriéndolos y de ponerlos en manos de Dios, con la esperanza de la resurrección. El Rosario es una de las oraciones que la Iglesia recomienda para ello.</p>
+    <p>No hay un Rosario distinto para los difuntos: es <strong>el Rosario de siempre, ofrecido por la persona fallecida</strong>, con una breve oración por ella al final de cada misterio. Lo puede dirigir <strong>cualquier familiar o amigo</strong>, aunque nunca lo haya hecho.</p>
+    <p class="nota">Abajo tienes una <a href="#hoja">hoja para imprimir</a> y llevar al tanatorio.</p>
+  </section>
+
+  <section class="card imprimible" id="hoja">
+    <h2>Rosario por el eterno descanso de…</h2>
+    <p class="solo-imprimir nota">rezoelsantorosario.app · Rosario por los difuntos</p>
+    <ol class="pasos">
+      <li><span class="n">1</span><div>
+        <h3>Al empezar</h3>
+        <p>Se hace la señal de la cruz y quien guía dice por quién se reza, por ejemplo:</p>
+        <p class="letanias"><span class="v">«Ofrecemos este Rosario por el eterno descanso de <b>(nombre)</b>».</span></p>
+      </div></li>
+      <li><span class="n">2</span><div>
+        <h3>Se reza el Rosario como siempre</h3>
+        <p>Los cinco misterios del día, cada uno con un Padrenuestro, diez Avemarías y un Gloria. <span class="no-imprimir">Si no lo recuerdas, sigue la guía <a href="{{ '/como-rezar-el-rosario/' | relative_url }}">Cómo rezar el Rosario</a>, que tiene todas las oraciones y la <a href="{{ '/como-rezar-el-rosario/#misterios-de-cada-dia' | relative_url }}">tabla de los misterios de cada día</a>.</span></p>
+      </div></li>
+      <li><span class="n">3</span><div>
+        <h3>Al acabar cada misterio, tras el Gloria</h3>
+        <p>Quien guía dice la primera línea y todos responden:</p>
+        <div class="letanias jaculatoria">
+          <p class="par"><span class="v">Dale, Señor, el descanso eterno.</span> <span class="r">Y brille para él (ella) la luz perpetua.</span></p>
+          <p class="par"><span class="v">Descanse en paz.</span> <span class="r">Amén.</span></p>
+        </div>
+      </div></li>
+      <li><span class="n">4</span><div>
+        <h3>Para terminar</h3>
+        <p>Se pueden rezar las <a href="{{ '/letanias-de-la-virgen/' | relative_url }}">letanías</a> y la Salve. Después, otra vez la jaculatoria y la oración por el difunto:</p>
+        <div class="letanias">
+          <p class="par"><span class="v">Oh Dios, que siempre tienes misericordia y perdonas: te pedimos humildemente por tu hijo (hija) <b>(nombre)</b>, a quien has llamado de este mundo. No lo (la) olvides; manda que los santos ángeles lo (la) reciban y lo (la) lleven a la casa del Padre, y, pues en ti esperó y creyó, concédele gozar de la alegría eterna. Por Jesucristo, nuestro Señor.</span> <span class="r">Amén.</span></p>
+          <p class="par"><span class="v">Su alma y las almas de todos los fieles difuntos, por la misericordia de Dios, descansen en paz.</span> <span class="r">Amén.</span></p>
+        </div>
+        <p>Y se termina con la señal de la cruz.</p>
+      </div></li>
+    </ol>
+  </section>
+
+  <section class="card imprimible">
+    <h2>Si se reza por una mujer o por varias personas</h2>
+    <table class="tabla-dias formas">
+      <thead><tr><th>Por</th><th>Se dice</th></tr></thead>
+      <tbody>
+        <tr><td>Un hombre</td><td>Dale, Señor, el descanso eterno. <b>Y brille para él la luz perpetua.</b> Descanse en paz. <b>Amén.</b></td></tr>
+        <tr><td>Una mujer</td><td>Dale, Señor, el descanso eterno. <b>Y brille para ella la luz perpetua.</b> Descanse en paz. <b>Amén.</b></td></tr>
+        <tr><td>Varias personas o todos los difuntos</td><td>Dales, Señor, el descanso eterno. <b>Y brille para ellos la luz perpetua.</b> Descansen en paz. <b>Amén.</b></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="card imprimible">
+    <h2>La Salve</h2>
+    <div class="letanias">
+{%- for p in site.data.oraciones.salve.partes %}
+      <p class="par"><span class="{% if forloop.first %}v{% else %}r{% endif %}">{{ p }}</span></p>
+{%- endfor %}
+    </div>
+  </section>
+
+  <section class="card no-imprimir">
+    <p class="centrado"><button class="btn btn-imprimir" type="button" onclick="window.print()">🖨 Imprimir la hoja</button></p>
+    <p class="nota centrado">En el móvil: menú del navegador (⋮) › <b>Compartir</b> › <b>Imprimir</b>. En el ordenador: <b>Ctrl + P</b>.</p>
+  </section>
+
+  <section class="card preguntas no-imprimir">
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Quién puede dirigirlo?</h3>
+    <p>Cualquier persona: un familiar, un amigo, un vecino. Si no hay sacerdote ni diácono, la Iglesia aconseja que las oraciones en la casa del difunto las dirijan los laicos.</p>
+    <h3>¿Qué es el novenario?</h3>
+    <p>Es la costumbre de rezar por el difunto durante nueve días seguidos, a menudo con el Rosario, en casa o en la parroquia. No es obligatorio: es una devoción que la Iglesia anima y que acompaña mucho a la familia.</p>
+    <h3>¿Qué es lo más importante que se puede hacer por un difunto?</h3>
+    <p>Ofrecer por él la Santa Misa. Es costumbre encargarla en el funeral, a los siete y a los treinta días, y en el aniversario. El Rosario, las oraciones y las obras de caridad acompañan a la Misa.</p>
+    <h3>¿Hay que rezarlo entero?</h3>
+    <p>No. Si hay poco tiempo, se puede rezar un solo misterio con la jaculatoria. Lo importante es rezar con fe y con cariño.</p>
+  </section>
+
+  <div class="no-imprimir">
+  {% include boton-app.html campana=page.campana %}
+  </div>
+
+  <section class="card no-imprimir">
+    <h2>Sigue leyendo</h2>
+    <ul class="otros-misterios">
+      <li><a href="{{ '/como-rezar-el-rosario/' | relative_url }}"><b>Cómo rezar el Rosario</b><small>Paso a paso, con las oraciones</small></a></li>
+      <li><a href="{{ '/letanias-de-la-virgen/' | relative_url }}"><b>Letanías de la Virgen</b><small>Para el final del Rosario</small></a></li>
+    </ul>
+  </section>

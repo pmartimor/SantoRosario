@@ -1,0 +1,26 @@
+---
+# Páginas de contenido (misterios, cómo rezar, letanías, difuntos).
+# Añade a la plantilla común: cabecera compacta, migas de pan y barra fija de la App.
+# Cabecera de cada página:
+#   campana: nombre de la campaña de Google Play (apartado 8 del plan)
+#   migas:   lista de pasos intermedios [{nombre, url}] entre «Inicio» y esta página
+#   h1 / h1_sub: título grande y subtítulo dorado
+layout: base
+barra: true
+---
+{%- assign t = site.data.enlaces.tiendas -%}
+<header class="hero hero-pagina">
+  <a class="marca" href="{{ '/' | relative_url }}"><img src="{{ '/ico1.webp' | relative_url }}" alt="" width="40" height="40"><span>Santo Rosario <b>sin Internet</b></span></a>
+  <h1>{{ page.h1 | default: page.title }}{% if page.h1_sub %} <span>{{ page.h1_sub }}</span>{% endif %}</h1>
+</header>
+
+<main>
+  <nav class="migas" aria-label="Estás en">
+    <a href="{{ '/' | relative_url }}">Inicio</a>
+{%- for m in page.migas %} <span aria-hidden="true">›</span> <a href="{{ m.url | relative_url }}">{{ m.nombre }}</a>{% endfor %}
+    <span aria-hidden="true">›</span> <span aria-current="page">{{ page.miga | default: page.h1 }}</span>
+  </nav>
+{{ content }}
+</main>
+
+<a class="barra-app" href="{{ t.play }}&amp;referrer=utm_source%3Dweb%26utm_campaign%3D{{ page.campana }}-barra" target="_blank" rel="noopener noreferrer">📿 <b>Descarga la App gratis</b> <small>sin anuncios · sin internet</small></a>

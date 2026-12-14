@@ -1,0 +1,11 @@
+{%- comment -%}
+  Texto de una oración (de _data/oraciones.yml), desplegable y sin JavaScript.
+  Uso: {% include oracion.html o="padrenuestro" %}   (abierta: abierta=true)
+{%- endcomment -%}
+{%- assign or = site.data.oraciones[include.o] -%}
+<details class="oracion"{% if include.abierta %} open{% endif %}>
+  <summary>{{ include.titulo | default: or.nombre }}</summary>
+{%- for p in or.partes %}
+  <p{% unless forloop.first %} class="resp"{% endunless %}>{{ p }}</p>
+{%- endfor %}
+</details>

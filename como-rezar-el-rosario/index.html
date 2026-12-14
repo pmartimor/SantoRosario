@@ -1,0 +1,131 @@
+---
+# Cómo rezar el Rosario paso a paso. Página «madre» de los misterios (plan, 5.1).
+# Oraciones: _data/oraciones.yml (las mismas de la App). Dibujo: _includes/svg/rosario.svg.
+# Aprobada por el equipo el 14-12-2026.
+layout: pagina
+campana: como-rezar
+title: "Cómo rezar el Rosario paso a paso (guía fácil)"
+description: "Guía sencilla para rezar el Santo Rosario: qué se reza en cada cuenta, los misterios de cada día y las oraciones completas, con vídeo y App gratis."
+h1: "Cómo rezar el Rosario"
+h1_sub: "Paso a paso"
+og:
+  titulo: "Cómo rezar el Rosario paso a paso"
+  imagen_alt: "Icono de la app Santo Rosario sin Internet"
+imagen: /videos/lunes.webp
+videos: [lunes]
+jsonld: jsonld/pagina.html
+---
+  <section class="card">
+    <p>El Rosario es una oración sencilla: mientras se repiten oraciones conocidas, se contemplan escenas de la vida de Jesús y de la Virgen María, los <strong>misterios</strong>. Se rezan cinco cada día, y en cada uno, un <strong>Padrenuestro</strong>, diez <strong>Avemarías</strong> y un <strong>Gloria</strong>.</p>
+    <p class="nota">Aquí va el modo de rezarlo que siguen nuestra App y nuestros vídeos. Toca el nombre de cada oración para ver su texto.</p>
+  </section>
+
+  <section class="card">
+    <h2>Las partes del rosario</h2>
+    {% include svg/rosario.svg %}
+    <ol class="leyenda">
+      <li><span class="n">1</span><span><b>Crucifijo:</b> señal de la cruz, acto de contrición y Credo.</span></li>
+      <li><span class="n">2</span><span><b>Cuentas que cuelgan:</b> la introducción.</span></li>
+      <li><span class="n">3</span><span><b>Medalla:</b> se anuncia cada misterio.</span></li>
+      <li><span class="n">4</span><span><b>Cuenta grande:</b> un Padrenuestro.</span></li>
+      <li><span class="n">5</span><span><b>Diez cuentas pequeñas:</b> diez Avemarías.</span></li>
+      <li><span class="n">6</span><span><b>Al acabar la decena:</b> Gloria y jaculatorias.</span></li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <h2>Paso a paso</h2>
+    <ol class="pasos">
+      <li><span class="n">1</span><div>
+        <h3>Al empezar, con el crucifijo</h3>
+        <p>Se hace la señal de la cruz, se pide perdón con el acto de contrición y se reza el Credo.</p>
+        {% include oracion.html o="senal_cruz" %}
+        {% include oracion.html o="contricion" %}
+        {% include oracion.html o="credo" %}
+      </div></li>
+      <li><span class="n">2</span><div>
+        <h3>La introducción</h3>
+        <p>Quien guía dice la primera parte y todos responden. Se termina con un Gloria.</p>
+        {% include oracion.html o="abre" titulo="Abre, Tú, Señor, mis labios" %}
+        {% include oracion.html o="ven" titulo="Ven, oh Dios, en mi ayuda" %}
+        {% include oracion.html o="gloria" %}
+        <p class="nota">En muchos lugares se rezan aquí un Padrenuestro, tres Avemarías (por la fe, la esperanza y la caridad) y un Gloria. Las dos formas son buenas.</p>
+      </div></li>
+      <li><span class="n">3</span><div>
+        <h3>Se anuncia el misterio</h3>
+        <p>Por ejemplo: «Primer misterio gozoso: la Encarnación del Hijo de Dios». Se puede dejar un momento de silencio para contemplarlo. Los misterios de cada día están en la tabla de abajo.</p>
+      </div></li>
+      <li><span class="n">4</span><div>
+        <h3>Un Padrenuestro</h3>
+        <p>En la cuenta grande.</p>
+        {% include oracion.html o="padrenuestro" %}
+      </div></li>
+      <li><span class="n">5</span><div>
+        <h3>Diez Avemarías</h3>
+        <p>Una en cada cuenta pequeña, pensando en el misterio.</p>
+        {% include oracion.html o="avemaria" %}
+      </div></li>
+      <li><span class="n">6</span><div>
+        <h3>Gloria y jaculatorias</h3>
+        <p>Al acabar la decena.</p>
+        {% include oracion.html o="gloria" %}
+        {% include oracion.html o="madre_gracia" %}
+        {% include oracion.html o="oh_jesus" %}
+      </div></li>
+      <li><span class="n" aria-hidden="true">↻</span><div>
+        <p class="vuelta">Se repiten los pasos 3 a 6 con los cinco misterios, dando la vuelta al rosario hasta volver a la medalla.</p>
+      </div></li>
+      <li><span class="n">7</span><div>
+        <h3>Para terminar</h3>
+        <p>Las <a href="{{ '/letanias-de-la-virgen/' | relative_url }}">letanías de la Virgen</a>; un Padrenuestro, un Avemaría y un Gloria por las intenciones del Papa; la Salve y las oraciones finales.</p>
+        {% include oracion.html o="salve" %}
+        {% include oracion.html o="bajo_tu_amparo" %}
+        {% include oracion.html o="concedenos" %}
+        {% include oracion.html o="ave_purisima" %}
+      </div></li>
+    </ol>
+  </section>
+
+  <section class="card" id="misterios-de-cada-dia">
+    <h2>Los misterios de cada día</h2>
+    <table class="tabla-dias">
+      <thead><tr><th>Día</th><th>Misterios</th><th>Vídeo</th></tr></thead>
+      <tbody>
+{%- assign semana = "lunes,martes,miércoles,jueves,viernes,sábado,domingo" | split: "," -%}
+{%- for d in semana %}{% assign v = site.data.videos.dias | where: "dia", d | first %}{% assign g = site.data.misterios[v.misterios] %}
+        <tr><td>{{ d | capitalize }}</td><td><a href="{{ g.url | relative_url }}">{{ g.nombre }}</a></td><td class="v"><a href="https://www.youtube.com/watch?v={{ v.id }}" target="_blank" rel="noopener noreferrer">▶ YouTube</a></td></tr>
+{%- endfor %}
+      </tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>Rézalo entero con el vídeo</h2>
+    <p class="intro">Con voz y texto, unos 29 minutos. El de cada día está en la tabla de arriba.</p>
+    {% include video.html dia="lunes" titulo="Santo Rosario completo (lunes)" %}
+  </section>
+
+  <section class="card preguntas">
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Cuánto se tarda en rezar el Rosario?</h3>
+    <p>Rezado con calma, entre 20 y 30 minutos. Nuestros vídeos duran unos 29 minutos, con las letanías.</p>
+    <h3>¿Qué hago si pierdo la cuenta de las Avemarías?</h3>
+    <p>No pasa nada: el Rosario es oración, no un examen. Sigue desde donde creas que ibas. La App lleva la cuenta por ti.</p>
+    <h3>¿Se puede rezar sin rosario?</h3>
+    <p>Sí. Se pueden contar las diez Avemarías con los dedos de las manos, o seguir la App o el vídeo.</p>
+    <h3>¿Se puede rezar solo una parte?</h3>
+    <p>Sí. Un solo misterio, una decena, ya es oración, y se puede completar el resto a lo largo del día.</p>
+    <h3>¿Qué misterios se rezan hoy?</h3>
+    <p>Depende del día de la semana: mira la <a href="#misterios-de-cada-dia">tabla de arriba</a> o la <a href="{{ '/' | relative_url }}">página principal</a>, que te los dice cada día.</p>
+  </section>
+
+  {% include boton-app.html campana=page.campana %}
+
+  <section class="card">
+    <h2>Los misterios</h2>
+    <ul class="otros-misterios">
+{%- for clave in site.data.misterios.orden %}{% assign o = site.data.misterios[clave] %}
+      <li><a href="{{ o.url | relative_url }}"><b>{{ o.nombre }}</b><small>{{ o.dias_texto }}</small></a></li>
+{%- endfor %}
+    </ul>
+  </section>

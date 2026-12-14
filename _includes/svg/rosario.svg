@@ -1,0 +1,87 @@
+<svg class="rosario" viewBox="0 0 360 520" role="img" aria-labelledby="rosario-t rosario-d" xmlns="http://www.w3.org/2000/svg">
+<title id="rosario-t">Dibujo de un rosario con sus partes numeradas</title>
+<desc id="rosario-d">1: crucifijo. 2: cuentas que cuelgan, para la introducción. 3: medalla, donde se anuncia cada misterio. 4: cuenta grande, Padrenuestro. 5: diez cuentas pequeñas, diez Avemarías. 6: al acabar la decena, Gloria y jaculatorias.</desc>
+<circle class="r-cadena" cx="180" cy="165" r="132" fill="none"/>
+<line class="r-cadena" x1="180" y1="303" x2="180" y2="453"/>
+<circle class="r-grande" cx="150.3" cy="293.6" r="7.2"/>
+<circle class="r-cuenta" cx="132.0" cy="287.9" r="4.6"/>
+<circle class="r-cuenta" cx="119.9" cy="282.5" r="4.6"/>
+<circle class="r-cuenta" cx="108.4" cy="275.9" r="4.6"/>
+<circle class="r-cuenta" cx="97.6" cy="268.2" r="4.6"/>
+<circle class="r-cuenta" cx="87.7" cy="259.4" r="4.6"/>
+<circle class="r-cuenta" cx="78.7" cy="249.7" r="4.6"/>
+<circle class="r-cuenta" cx="70.7" cy="239.1" r="4.6"/>
+<circle class="r-cuenta" cx="63.9" cy="227.7" r="4.6"/>
+<circle class="r-cuenta" cx="58.2" cy="215.8" r="4.6"/>
+<circle class="r-cuenta" cx="53.7" cy="203.3" r="4.6"/>
+<circle class="r-grande" cx="49.5" cy="184.6" r="7.2"/>
+<circle class="r-cuenta" cx="48.0" cy="165.4" r="4.6"/>
+<circle class="r-cuenta" cx="48.6" cy="152.2" r="4.6"/>
+<circle class="r-cuenta" cx="50.6" cy="139.1" r="4.6"/>
+<circle class="r-cuenta" cx="53.8" cy="126.2" r="4.6"/>
+<circle class="r-cuenta" cx="58.3" cy="113.8" r="4.6"/>
+<circle class="r-cuenta" cx="64.1" cy="101.9" r="4.6"/>
+<circle class="r-cuenta" cx="71.0" cy="90.6" r="4.6"/>
+<circle class="r-cuenta" cx="79.0" cy="80.0" r="4.6"/>
+<circle class="r-cuenta" cx="88.0" cy="70.3" r="4.6"/>
+<circle class="r-cuenta" cx="98.0" cy="61.6" r="4.6"/>
+<circle class="r-grande" cx="113.9" cy="50.8" r="7.2"/>
+<circle class="r-cuenta" cx="131.2" cy="42.4" r="4.6"/>
+<circle class="r-cuenta" cx="143.7" cy="38.1" r="4.6"/>
+<circle class="r-cuenta" cx="156.6" cy="35.1" r="4.6"/>
+<circle class="r-cuenta" cx="169.7" cy="33.4" r="4.6"/>
+<circle class="r-cuenta" cx="183.0" cy="33.0" r="4.6"/>
+<circle class="r-cuenta" cx="196.2" cy="34.0" r="4.6"/>
+<circle class="r-cuenta" cx="209.2" cy="36.3" r="4.6"/>
+<circle class="r-cuenta" cx="222.0" cy="39.9" r="4.6"/>
+<circle class="r-cuenta" cx="234.3" cy="44.7" r="4.6"/>
+<circle class="r-cuenta" cx="246.1" cy="50.8" r="4.6"/>
+<circle class="r-grande" cx="262.0" cy="61.6" r="7.2"/>
+<circle class="r-cuenta" cx="276.1" cy="74.6" r="4.6"/>
+<circle class="r-cuenta" cx="284.7" cy="84.6" r="4.6"/>
+<circle class="r-cuenta" cx="292.3" cy="95.6" r="4.6"/>
+<circle class="r-cuenta" cx="298.7" cy="107.2" r="4.6"/>
+<circle class="r-cuenta" cx="303.9" cy="119.3" r="4.6"/>
+<circle class="r-cuenta" cx="307.8" cy="132.0" r="4.6"/>
+<circle class="r-cuenta" cx="310.5" cy="145.0" r="4.6"/>
+<circle class="r-cuenta" cx="311.8" cy="158.1" r="4.6"/>
+<circle class="r-cuenta" cx="311.8" cy="171.4" r="4.6"/>
+<circle class="r-cuenta" cx="310.5" cy="184.6" r="4.6"/>
+<circle class="r-grande" cx="306.3" cy="203.3" r="7.2"/>
+<circle class="r-cuenta" cx="299.4" cy="221.2" r="4.6"/>
+<circle class="r-cuenta" cx="293.2" cy="232.9" r="4.6"/>
+<circle class="r-cuenta" cx="285.8" cy="243.9" r="4.6"/>
+<circle class="r-cuenta" cx="277.4" cy="254.1" r="4.6"/>
+<circle class="r-cuenta" cx="267.9" cy="263.5" r="4.6"/>
+<circle class="r-cuenta" cx="257.6" cy="271.8" r="4.6"/>
+<circle class="r-cuenta" cx="246.5" cy="279.0" r="4.6"/>
+<circle class="r-cuenta" cx="234.8" cy="285.1" r="4.6"/>
+<circle class="r-cuenta" cx="222.4" cy="290.0" r="4.6"/>
+<circle class="r-cuenta" cx="209.7" cy="293.6" r="4.6"/>
+<circle class="r-grande" cx="180" cy="337" r="7.2"/>
+<circle class="r-cuenta" cx="180" cy="361" r="4.6"/>
+<circle class="r-cuenta" cx="180" cy="379" r="4.6"/>
+<circle class="r-cuenta" cx="180" cy="397" r="4.6"/>
+<circle class="r-grande" cx="180" cy="423" r="7.2"/>
+<ellipse class="r-medalla" cx="180" cy="307" rx="13" ry="16"/>
+<text class="r-medalla-m" x="180" y="313" text-anchor="middle">M</text>
+<path class="r-cruz" d="M176 453 h8 v18 h14 v8 h-14 v36 h-8 v-36 h-14 v-8 h14 z"/>
+<line class="r-guia" x1="250" y1="483" x2="196.0" y2="477.0"/>
+<circle class="r-num" cx="250" cy="483" r="13"/>
+<text class="r-num-t" x="250" y="488" text-anchor="middle">1</text>
+<line class="r-guia" x1="250" y1="381" x2="190.0" y2="379.0"/>
+<circle class="r-num" cx="250" cy="381" r="13"/>
+<text class="r-num-t" x="250" y="386" text-anchor="middle">2</text>
+<line class="r-guia" x1="246" y1="309" x2="194.0" y2="307.0"/>
+<circle class="r-num" cx="246" cy="309" r="13"/>
+<text class="r-num-t" x="246" y="314" text-anchor="middle">3</text>
+<line class="r-guia" x1="102.30646082660982" y1="327.61684855165106" x2="144.3" y2="298.6"/>
+<circle class="r-num" cx="102.30646082660982" cy="327.61684855165106" r="13"/>
+<text class="r-num-t" x="102.30646082660982" y="332.61684855165106" text-anchor="middle">4</text>
+<line class="r-guia" x1="43.71450217712572" y1="259.3789536474328" x2="80.7" y2="259.4"/>
+<circle class="r-num" cx="43.71450217712572" cy="259.3789536474328" r="13"/>
+<text class="r-num-t" x="43.71450217712572" y="264.3789536474328" text-anchor="middle">5</text>
+<line class="r-guia" x1="13.683371670244355" y1="167.31591584971414" x2="49.6" y2="191.9"/>
+<circle class="r-num" cx="13.683371670244355" cy="167.31591584971414" r="13"/>
+<text class="r-num-t" x="13.683371670244355" y="172.31591584971414" text-anchor="middle">6</text>
+</svg>
