@@ -1,63 +1,62 @@
 <svg class="rosario" viewBox="0 0 360 520" role="img" aria-labelledby="rosario-t rosario-d" xmlns="http://www.w3.org/2000/svg">
 <title id="rosario-t">Dibujo de un rosario con sus partes numeradas</title>
-<desc id="rosario-d">1: crucifijo. 2: cuentas que cuelgan, para la introducción. 3: medalla, donde se anuncia cada misterio. 4: cuenta grande, Padrenuestro. 5: diez cuentas pequeñas, diez Avemarías. 6: al acabar la decena, Gloria y jaculatorias.</desc>
+<desc id="rosario-d">1: crucifijo. 2: cuentas que cuelgan, para la introducción. 3: medalla, donde se anuncia el primer misterio y se reza su Padrenuestro. 4: cuentas grandes, para los demás misterios y su Padrenuestro. 5: diez cuentas pequeñas, diez Avemarías. 6: al acabar la decena, Gloria y jaculatorias.</desc>
 <circle class="r-cadena" cx="180" cy="165" r="132" fill="none"/>
 <line class="r-cadena" x1="180" y1="303" x2="180" y2="453"/>
-<circle class="r-grande" cx="150.3" cy="293.6" r="7.2"/>
-<circle class="r-cuenta" cx="132.0" cy="287.9" r="4.6"/>
-<circle class="r-cuenta" cx="119.9" cy="282.5" r="4.6"/>
-<circle class="r-cuenta" cx="108.4" cy="275.9" r="4.6"/>
-<circle class="r-cuenta" cx="97.6" cy="268.2" r="4.6"/>
-<circle class="r-cuenta" cx="87.7" cy="259.4" r="4.6"/>
-<circle class="r-cuenta" cx="78.7" cy="249.7" r="4.6"/>
-<circle class="r-cuenta" cx="70.7" cy="239.1" r="4.6"/>
-<circle class="r-cuenta" cx="63.9" cy="227.7" r="4.6"/>
-<circle class="r-cuenta" cx="58.2" cy="215.8" r="4.6"/>
-<circle class="r-cuenta" cx="53.7" cy="203.3" r="4.6"/>
-<circle class="r-grande" cx="49.5" cy="184.6" r="7.2"/>
-<circle class="r-cuenta" cx="48.0" cy="165.4" r="4.6"/>
-<circle class="r-cuenta" cx="48.6" cy="152.2" r="4.6"/>
-<circle class="r-cuenta" cx="50.6" cy="139.1" r="4.6"/>
-<circle class="r-cuenta" cx="53.8" cy="126.2" r="4.6"/>
-<circle class="r-cuenta" cx="58.3" cy="113.8" r="4.6"/>
-<circle class="r-cuenta" cx="64.1" cy="101.9" r="4.6"/>
-<circle class="r-cuenta" cx="71.0" cy="90.6" r="4.6"/>
-<circle class="r-cuenta" cx="79.0" cy="80.0" r="4.6"/>
-<circle class="r-cuenta" cx="88.0" cy="70.3" r="4.6"/>
-<circle class="r-cuenta" cx="98.0" cy="61.6" r="4.6"/>
-<circle class="r-grande" cx="113.9" cy="50.8" r="7.2"/>
-<circle class="r-cuenta" cx="131.2" cy="42.4" r="4.6"/>
-<circle class="r-cuenta" cx="143.7" cy="38.1" r="4.6"/>
-<circle class="r-cuenta" cx="156.6" cy="35.1" r="4.6"/>
-<circle class="r-cuenta" cx="169.7" cy="33.4" r="4.6"/>
-<circle class="r-cuenta" cx="183.0" cy="33.0" r="4.6"/>
-<circle class="r-cuenta" cx="196.2" cy="34.0" r="4.6"/>
-<circle class="r-cuenta" cx="209.2" cy="36.3" r="4.6"/>
-<circle class="r-cuenta" cx="222.0" cy="39.9" r="4.6"/>
-<circle class="r-cuenta" cx="234.3" cy="44.7" r="4.6"/>
-<circle class="r-cuenta" cx="246.1" cy="50.8" r="4.6"/>
-<circle class="r-grande" cx="262.0" cy="61.6" r="7.2"/>
-<circle class="r-cuenta" cx="276.1" cy="74.6" r="4.6"/>
-<circle class="r-cuenta" cx="284.7" cy="84.6" r="4.6"/>
-<circle class="r-cuenta" cx="292.3" cy="95.6" r="4.6"/>
-<circle class="r-cuenta" cx="298.7" cy="107.2" r="4.6"/>
-<circle class="r-cuenta" cx="303.9" cy="119.3" r="4.6"/>
-<circle class="r-cuenta" cx="307.8" cy="132.0" r="4.6"/>
-<circle class="r-cuenta" cx="310.5" cy="145.0" r="4.6"/>
-<circle class="r-cuenta" cx="311.8" cy="158.1" r="4.6"/>
-<circle class="r-cuenta" cx="311.8" cy="171.4" r="4.6"/>
-<circle class="r-cuenta" cx="310.5" cy="184.6" r="4.6"/>
-<circle class="r-grande" cx="306.3" cy="203.3" r="7.2"/>
-<circle class="r-cuenta" cx="299.4" cy="221.2" r="4.6"/>
-<circle class="r-cuenta" cx="293.2" cy="232.9" r="4.6"/>
-<circle class="r-cuenta" cx="285.8" cy="243.9" r="4.6"/>
-<circle class="r-cuenta" cx="277.4" cy="254.1" r="4.6"/>
-<circle class="r-cuenta" cx="267.9" cy="263.5" r="4.6"/>
-<circle class="r-cuenta" cx="257.6" cy="271.8" r="4.6"/>
-<circle class="r-cuenta" cx="246.5" cy="279.0" r="4.6"/>
-<circle class="r-cuenta" cx="234.8" cy="285.1" r="4.6"/>
-<circle class="r-cuenta" cx="222.4" cy="290.0" r="4.6"/>
-<circle class="r-cuenta" cx="209.7" cy="293.6" r="4.6"/>
+<circle class="r-cuenta" cx="154.8" cy="294.6" r="4.6"/>
+<circle class="r-cuenta" cx="141.5" cy="291.3" r="4.6"/>
+<circle class="r-cuenta" cx="128.5" cy="286.6" r="4.6"/>
+<circle class="r-cuenta" cx="116.2" cy="280.5" r="4.6"/>
+<circle class="r-cuenta" cx="104.5" cy="273.3" r="4.6"/>
+<circle class="r-cuenta" cx="93.6" cy="264.8" r="4.6"/>
+<circle class="r-cuenta" cx="83.7" cy="255.3" r="4.6"/>
+<circle class="r-cuenta" cx="74.9" cy="244.8" r="4.6"/>
+<circle class="r-cuenta" cx="67.1" cy="233.4" r="4.6"/>
+<circle class="r-cuenta" cx="60.6" cy="221.3" r="4.6"/>
+<circle class="r-grande" cx="53.5" cy="202.7" r="7.2"/>
+<circle class="r-cuenta" cx="49.3" cy="183.2" r="4.6"/>
+<circle class="r-cuenta" cx="48.1" cy="169.5" r="4.6"/>
+<circle class="r-cuenta" cx="48.3" cy="155.8" r="4.6"/>
+<circle class="r-cuenta" cx="50.0" cy="142.1" r="4.6"/>
+<circle class="r-cuenta" cx="53.1" cy="128.7" r="4.6"/>
+<circle class="r-cuenta" cx="57.5" cy="115.7" r="4.6"/>
+<circle class="r-cuenta" cx="63.3" cy="103.2" r="4.6"/>
+<circle class="r-cuenta" cx="70.4" cy="91.4" r="4.6"/>
+<circle class="r-cuenta" cx="78.6" cy="80.4" r="4.6"/>
+<circle class="r-cuenta" cx="88.0" cy="70.4" r="4.6"/>
+<circle class="r-grande" cx="103.3" cy="57.6" r="7.2"/>
+<circle class="r-cuenta" cx="120.3" cy="47.3" r="4.6"/>
+<circle class="r-cuenta" cx="132.9" cy="41.7" r="4.6"/>
+<circle class="r-cuenta" cx="146.0" cy="37.5" r="4.6"/>
+<circle class="r-cuenta" cx="159.4" cy="34.6" r="4.6"/>
+<circle class="r-cuenta" cx="173.1" cy="33.2" r="4.6"/>
+<circle class="r-cuenta" cx="186.9" cy="33.2" r="4.6"/>
+<circle class="r-cuenta" cx="200.6" cy="34.6" r="4.6"/>
+<circle class="r-cuenta" cx="214.0" cy="37.5" r="4.6"/>
+<circle class="r-cuenta" cx="227.1" cy="41.7" r="4.6"/>
+<circle class="r-cuenta" cx="239.7" cy="47.3" r="4.6"/>
+<circle class="r-grande" cx="256.7" cy="57.6" r="7.2"/>
+<circle class="r-cuenta" cx="272.0" cy="70.4" r="4.6"/>
+<circle class="r-cuenta" cx="281.4" cy="80.4" r="4.6"/>
+<circle class="r-cuenta" cx="289.6" cy="91.4" r="4.6"/>
+<circle class="r-cuenta" cx="296.7" cy="103.2" r="4.6"/>
+<circle class="r-cuenta" cx="302.5" cy="115.7" r="4.6"/>
+<circle class="r-cuenta" cx="306.9" cy="128.7" r="4.6"/>
+<circle class="r-cuenta" cx="310.0" cy="142.1" r="4.6"/>
+<circle class="r-cuenta" cx="311.7" cy="155.8" r="4.6"/>
+<circle class="r-cuenta" cx="311.9" cy="169.5" r="4.6"/>
+<circle class="r-cuenta" cx="310.7" cy="183.2" r="4.6"/>
+<circle class="r-grande" cx="306.5" cy="202.7" r="7.2"/>
+<circle class="r-cuenta" cx="299.4" cy="221.3" r="4.6"/>
+<circle class="r-cuenta" cx="292.9" cy="233.4" r="4.6"/>
+<circle class="r-cuenta" cx="285.1" cy="244.8" r="4.6"/>
+<circle class="r-cuenta" cx="276.3" cy="255.3" r="4.6"/>
+<circle class="r-cuenta" cx="266.4" cy="264.8" r="4.6"/>
+<circle class="r-cuenta" cx="255.5" cy="273.3" r="4.6"/>
+<circle class="r-cuenta" cx="243.8" cy="280.5" r="4.6"/>
+<circle class="r-cuenta" cx="231.5" cy="286.6" r="4.6"/>
+<circle class="r-cuenta" cx="218.5" cy="291.3" r="4.6"/>
+<circle class="r-cuenta" cx="205.2" cy="294.6" r="4.6"/>
 <circle class="r-grande" cx="180" cy="337" r="7.2"/>
 <circle class="r-cuenta" cx="180" cy="361" r="4.6"/>
 <circle class="r-cuenta" cx="180" cy="379" r="4.6"/>
@@ -75,13 +74,13 @@
 <line class="r-guia" x1="246" y1="309" x2="194.0" y2="307.0"/>
 <circle class="r-num" cx="246" cy="309" r="13"/>
 <text class="r-num-t" x="246" y="314" text-anchor="middle">3</text>
-<line class="r-guia" x1="102.30646082660982" y1="327.61684855165106" x2="144.3" y2="298.6"/>
-<circle class="r-num" cx="102.30646082660982" cy="327.61684855165106" r="13"/>
-<text class="r-num-t" x="102.30646082660982" y="332.61684855165106" text-anchor="middle">4</text>
-<line class="r-guia" x1="43.71450217712572" y1="259.3789536474328" x2="80.7" y2="259.4"/>
-<circle class="r-num" cx="43.71450217712572" cy="259.3789536474328" r="13"/>
-<text class="r-num-t" x="43.71450217712572" y="264.3789536474328" text-anchor="middle">5</text>
-<line class="r-guia" x1="13.683371670244355" y1="167.31591584971414" x2="49.6" y2="191.9"/>
-<circle class="r-num" cx="13.683371670244355" cy="167.31591584971414" r="13"/>
-<text class="r-num-t" x="13.683371670244355" y="172.31591584971414" text-anchor="middle">6</text>
+<line class="r-guia" x1="13.49839714121461" y1="172.7007224620184" x2="46.5" y2="197.7"/>
+<circle class="r-num" cx="13.49839714121461" cy="172.7007224620184" r="13"/>
+<text class="r-num-t" x="13.49839714121461" y="177.7007224620184" text-anchor="middle">4</text>
+<line class="r-guia" x1="60.50145030666832" y1="273.2772782914473" x2="97.5" y2="273.3"/>
+<circle class="r-num" cx="60.50145030666832" cy="273.2772782914473" r="13"/>
+<text class="r-num-t" x="60.50145030666832" y="278.2772782914473" text-anchor="middle">5</text>
+<line class="r-guia" x1="14.616261896065879" y1="229.31627718813868" x2="53.1" y2="215.0"/>
+<circle class="r-num" cx="14.616261896065879" cy="229.31627718813868" r="13"/>
+<text class="r-num-t" x="14.616261896065879" y="234.31627718813868" text-anchor="middle">6</text>
 </svg>
